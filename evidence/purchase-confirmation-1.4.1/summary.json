@@ -1,0 +1,15 @@
+{
+  "unitTests": 70,
+  "unitFailures": 0,
+  "purchaseChecks": 48,
+  "financialScenarios": 36,
+  "minecraft": "1.21.1",
+  "java": "21",
+  "fabricLoader": "0.17.2",
+  "cobblemon": "1.8.3",
+  "impactor": "5.3.5",
+  "luckPerms": "5.4.140",
+  "nativeServerExit": 0,
+  "graphicalClientTest": false,
+  "jarSha256": "79f929f95fa3d18229a7caaeb916908f27d844635b6a897b3b739b76a16a7d4d"
+}

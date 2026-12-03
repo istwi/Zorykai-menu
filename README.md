@@ -1,3 +1,9 @@
+# ZorykaiMenus 1.4.1 — confirmação de compra com acabamento vanilla
+
+[Baixar JAR 1.4.1](dist/v1.4.1/zorykaimenus-1.4.1.jar) · [Pack combinado com Breed](dist/v1.4.1/combined/Zorykai-Breed-Purchase-1.4.1.zip) · [Instalação e detalhes](docs/purchase-confirmation/REDESIGN-1.4.1.md).
+
+Quadro grande do produto, divisões cinza com relevo vanilla, Poké Balls de quantidade e ações amplas. Sem papéis de quantidade ou quadros financeiros redundantes. Preços e saldo nos tooltips. Alteração exclusiva da confirmação de compra.
+
 # ZorykaiMenus 1.4.0 — confirmação de compra com pack exclusivo
 
 [Baixar JAR 1.4.0](dist/v1.4.0/zorykaimenus-1.4.0.jar) · [Resource pack](dist/v1.4.0/Zorykai-Purchase-1.4.0.zip) · [Instalação, SHA-1 e fallback](docs/purchase-confirmation/README.md).

@@ -17,7 +17,7 @@ public final class PurchasePack {
   if(packet.status()==ResourcePackStatusC2SPacket.Status.SUCCESSFULLY_LOADED)loaded.put(player,packet.id());else loaded.remove(player);
  }
  public static boolean active(ServerPlayerEntity p){var a=ZorykaiMenus.instance;return a!=null&&bool(obj(a.catalog.get().config(),"purchaseConfirmation"),"resourcePackEnabled",true)&&configuredId().equals(loaded.get(p.getUuid()));}
- public static Text title(ServerPlayerEntity p){return active(p)?Text.literal("\ue100\ue000").styled(s->s.withFont(FONT).withColor(0xffffff).withItalic(false)):Text.literal("Confirmar compra").styled(s->s.withColor(0x5555ff));}
+ public static Text title(ServerPlayerEntity p){return active(p)?Text.literal("\ue100\ue000").styled(s->s.withFont(FONT).withColor(0xffffff).withItalic(false)):Text.literal("Confirmar compra").styled(s->s.withColor(0x404040));}
  public static void forget(UUID id){loaded.remove(id);}
  public static void clear(){loaded.clear();}
 }

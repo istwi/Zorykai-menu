@@ -1,3 +1,5 @@
+> Versão mais recente: [layout simplificado 1.4.1 e instalação](REDESIGN-1.4.1.md). As instruções abaixo documentam a versão 1.4.0.
+
 # Pack combinado: Breed + confirmação de compra
 
 [Baixar ZIP combinado](../../dist/v1.4.0/combined/Zorykai-Breed-Purchase-1.4.0.zip)

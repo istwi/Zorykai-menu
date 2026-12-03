@@ -1,3 +1,5 @@
+> Versão mais recente: [layout simplificado 1.4.1 e instalação](REDESIGN-1.4.1.md). As instruções abaixo documentam a versão 1.4.0.
+
 # Confirmar compra — ZorykaiMenus 1.4.0
 
 Somente a **confirmação de COMPRA** recebe o novo layout. Menus comuns, página da

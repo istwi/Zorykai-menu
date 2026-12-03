@@ -8,46 +8,100 @@ PACK=ROOT/'resource-pack'; NS='zorykaimenus_purchase'
 import shutil
 for old in [PACK/'assets/minecraft',PACK/f'assets/{NS}/models',PACK/f'assets/{NS}/textures/item']:
  if old.exists():shutil.rmtree(old)
+# Original variable-width 5x7 pixel lettering; no global Minecraft font override.
 PATTERNS={
-'A':'010/101/111/101/101','B':'110/101/110/101/110','C':'011/100/100/100/011','D':'110/101/101/101/110','E':'111/100/110/100/111','F':'111/100/110/100/100','G':'011/100/101/101/011','H':'101/101/111/101/101','I':'111/010/010/010/111','J':'001/001/001/101/010','K':'101/101/110/101/101','L':'100/100/100/100/111','M':'101/111/111/101/101','N':'101/111/111/111/101','O':'010/101/101/101/010','P':'110/101/110/100/100','Q':'010/101/101/111/011','R':'110/101/110/101/101','S':'011/100/010/001/110','T':'111/010/010/010/010','U':'101/101/101/101/111','V':'101/101/101/101/010','W':'101/101/111/111/101','X':'101/101/010/101/101','Y':'101/101/010/010/010','Z':'111/001/010/100/111',
-'0':'111/101/101/101/111','1':'010/110/010/010/111','2':'110/001/010/100/111','3':'110/001/010/001/110','4':'101/101/111/001/001','5':'111/100/110/001/110','6':'011/100/111/101/111','7':'111/001/010/010/010','8':'111/101/111/101/111','9':'111/101/111/001/110','+':'000/010/111/010/000','-':'000/000/111/000/000','.':'000/000/000/000/010','$':'010/111/110/011/010','%':'101/001/010/100/101',' ':'000/000/000/000/000'}
+'A':'01110/10001/10001/11111/10001/10001/10001',
+'C':'01111/10000/10000/10000/10000/10000/01111',
+'F':'11111/10000/10000/11110/10000/10000/10000',
+'I':'111/010/010/010/010/010/111',
+'M':'10001/11011/10101/10101/10001/10001/10001',
+'P':'11110/10001/10001/11110/10000/10000/10000',
+'Q':'01110/10001/10001/10001/10101/10010/01101',
+'S':'01111/10000/10000/01110/00001/00001/11110',
+'T':'11111/00100/00100/00100/00100/00100/00100',
+'U':'10001/10001/10001/10001/10001/10001/01110',
+'V':'10001/10001/10001/10001/10001/01010/00100',
+'Z':'11111/00001/00010/00100/01000/10000/11111',
+'a':'00000/00000/01110/00001/01111/10001/01111',
+'c':'00000/00000/01111/10000/10000/10000/01111',
+'d':'00001/00001/01111/10001/10001/10001/01111',
+'e':'00000/00000/01110/10001/11111/10000/01111',
+'f':'00110/01001/01000/11100/01000/01000/01000',
+'g':'00000/00000/01111/10001/10001/01111/00001/01110',
+'h':'10000/10000/11110/10001/10001/10001/10001',
+'i':'010/000/110/010/010/010/111',
+'l':'110/010/010/010/010/010/111',
+'m':'00000/00000/11010/10101/10101/10101/10101',
+'n':'00000/00000/11110/10001/10001/10001/10001',
+'o':'00000/00000/01110/10001/10001/10001/01110',
+'p':'00000/00000/11110/10001/10001/10001/11110/10000',
+'r':'00000/00000/10110/11000/10000/10000/10000',
+'s':'00000/00000/01111/10000/01110/00001/11110',
+'ó':'00010/00100/01110/10001/10001/10001/01110',
+'t':'0100/0100/1110/0100/0100/0101/0010',
+'u':'00000/00000/10001/10001/10001/10011/01101',
+'x':'00000/00000/10001/01010/00100/01010/10001',
+'0':'01110/10001/10011/10101/11001/10001/01110',
+'1':'010/110/010/010/010/010/111',
+'4':'00010/00110/01010/10010/11111/00010/00010',
+'6':'00110/01000/10000/11110/10001/10001/01110',
+'+':'00000/00100/00100/11111/00100/00100/00000',
+'-':'00000/00000/00000/11111/00000/00000/00000',
+'.':'0/0/0/0/0/1/1',
+' ':'000/000/000/000/000/000/000'
+}
 def save_json(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-def text(im,xy,value,color,scale=1):
- d=ImageDraw.Draw(im);x,y=xy
- for ch in value.upper():
-  for row,line in enumerate(PATTERNS.get(ch,PATTERNS[' ']).split('/')):
+def width(value):return sum(len(PATTERNS[ch].split('/')[0])+1 for ch in value)-1
+LABELS=[]
+def text(im,xy,value,color):
+ d=ImageDraw.Draw(im);x,y=xy;start=x
+ for ch in value:
+  lines=PATTERNS[ch].split('/')
+  for row,line in enumerate(lines):
    for col,v in enumerate(line):
-    if v=='1':d.rectangle((x+col*scale,y+row*scale,x+(col+1)*scale-1,y+(row+1)*scale-1),fill=color)
-  x+=4*scale
-BLUE='#5555ff';LIGHT='#aaaaff';DARK='#0b101f';EDGE='#252f55'
+    if v=='1':d.point((x+col,y+row),fill=color)
+  x+=len(lines[0])+1
+ LABELS.append((start,y,x-1,y+max(len(PATTERNS[ch].split('/')) for ch in value),value))
+BLUE='#667ca5';LIGHT='#ffffff';DARK='#c6c6c6';EDGE='#373737'
 im=Image.new('RGBA',(256,256),(0,0,0,0));d=ImageDraw.Draw(im)
-d.rectangle((0,0,175,125),fill=DARK);d.rectangle((1,1,174,124),outline=BLUE);d.line((2,2,173,2),fill=LIGHT);d.rectangle((4,4,171,15),fill='#101b3f',outline=BLUE)
-text(im,(24,5),'CONFIRMAR COMPRA',LIGHT,2)
-text(im,(8,5),'Z',BLUE,2);text(im,(160,5),'Z',BLUE,2)
-def box(col,row,width=1):
- x,y=7+18*col,17+18*row;d.rectangle((x,y,x+18*width-1,y+17),fill='#111b2c',outline=EDGE);d.line((x+1,y+1,x+18*width-2,y+1),fill=BLUE)
-box(0,0,3);d.rectangle((7,17,60,70),fill='#101a2a',outline=BLUE);text(im,(20,21),'PRODUTO',LIGHT);text(im,(18,62),'DETALHES','#8998b5')
-for row,pair in enumerate([('UNID.','SALDO'),('VIP','TOTAL'),('APOS','QTD')]):
- for col,label in zip([3,6],pair):
-  box(col,row,3);x=28+18*col;y=21+18*row;text(im,(x,y),label,LIGHT);text(im,(x,y+7),'VALOR','#8593ad')
-for col,w in [(0,2),(2,2),(4,1),(5,2),(7,2)]:box(col,3,w)
-text(im,(28,79),'X1',LIGHT);text(im,(62,79),'X16',LIGHT);text(im,(116,79),'X64',LIGHT);text(im,(154,79),'MAX',LIGHT)
-for col,w,label in [(0,2,'-10'),(2,2,'-1'),(5,2,'+1'),(7,2,'+10')]:
- box(col,4,w);text(im,(28+18*col,96),label,LIGHT)
-box(4,4)
-for col,label,color in [(0,'VOLTAR',LIGHT),(3,'COMPRAR','#75fa91'),(6,'CANCELAR','#ff7272')]:
- box(col,5,3);text(im,(27+18*col,114),label,color)
+# Familiar vanilla frame and bevels, only in the purchase title glyph.
+d.rectangle((0,0,175,125),fill='#111111');d.rectangle((1,1,174,124),fill='#555555');d.rectangle((2,2,173,123),fill=DARK)
+d.line((3,3,172,3),fill='#ffffff');d.line((3,3,3,122),fill='#ffffff')
+text(im,((176-width('Confirmar compra'))//2,6),'Confirmar compra','#404040')
+def bevel(rect,raised=True):
+ x1,y1,x2,y2=rect
+ d.rectangle(rect,fill='#c6c6c6' if raised else '#8b8b8b')
+ top,bottom=('#ffffff','#555555') if raised else ('#373737','#ffffff')
+ d.line((x1,y2,x1,y1,x2,y1),fill=top)
+ d.line((x1,y2,x2,y2,x2,y1),fill=bottom)
+# Large 3x3 product frame; no redundant labels or financial indicator grid.
+bevel((7,17,60,70),False)
+for col,row,label in [(3,0,'-10'),(6,0,'-1'),(3,1,'+1'),(6,1,'+10')]:
+ x,y=7+18*col,17+18*row
+ bevel((x,y,x+53,y+17));text(im,(28+18*col,22+18*row),label,'#404040')
+bevel((61,53,168,70));text(im,(82,58),'Max','#404040')
+# Breathing room separates the product/quantity region from the final decisions.
+d.line((8,80,167,80),fill='#888888');d.line((8,81,167,81),fill='#ffffff')
+for first,label in [(0,'Voltar'),(3,'Comprar'),(6,'Cancelar')]:
+ x=7+18*first;bevel((x,89,x+53,124))
+ text(im,(x+(54-width(label))//2,94),label,'#404040')
+ICON_SLOTS=[10,3,6,12,15,21,46,49,52]
+for x1,y1,x2,y2,label in LABELS:
+ assert 0<=x1<x2<=175 and 0<=y1<y2<=125,(label,x1,y1,x2,y2)
+ for slot in ICON_SLOTS:
+  ix,iy=8+18*(slot%9),18+18*(slot//9)
+  assert x2<=ix or x1>=ix+16 or y2<=iy or y1>=iy+16,('Label overlaps item',label,slot)
 p=PACK/f'assets/{NS}/textures/gui/purchase_confirm.png';p.parent.mkdir(parents=True,exist_ok=True);im.save(p)
-save_json(PACK/'pack.mcmeta',{'pack':{'pack_format':34,'description':'Zorykai • confirmação de COMPRA exclusiva • 1.21.1'}})
+save_json(PACK/'pack.mcmeta',{'pack':{'pack_format':34,'description':'Zorykai • compra simples em estilo vanilla • 1.21.1'}})
 save_json(PACK/f'assets/{NS}/font/ui.json',{'providers':[{'type':'space','advances':{'\ue100':-8}},{'type':'bitmap','file':f'{NS}:gui/purchase_confirm.png','height':256,'ascent':13,'chars':['\ue000']}]})
 # Simple icon and enlarged texture preview are original procedural art, not a screenshot of gameplay.
-icon=Image.new('RGBA',(64,64),DARK);ImageDraw.Draw(icon).rectangle((1,1,62,62),outline=BLUE,width=3);text(icon,(12,17),'Z',LIGHT,8);icon.save(PACK/'pack.png')
+icon=Image.new('RGBA',(64,64),DARK);ImageDraw.Draw(icon).rounded_rectangle((2,2,61,61),radius=6,outline=BLUE,width=2);text(icon,(29,28),'Z',LIGHT);icon.save(PACK/'pack.png')
 preview=im.crop((0,0,176,126)).resize((1056,756),Image.Resampling.NEAREST)
 preview.save(ROOT/'docs/purchase-preview.png')
-out=ROOT/'dist/v1.4.0';out.mkdir(parents=True,exist_ok=True)
-with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.0.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+out=ROOT/'dist/v1.4.1';out.mkdir(parents=True,exist_ok=True)
+with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.1.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
  for f in sorted(PACK.rglob('*')):
   if f.is_file():
    info=zipfile.ZipInfo(f.relative_to(PACK).as_posix(),(2026,12,3,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o644<<16;z.writestr(info,f.read_bytes())
-data=(out/'Zorykai-Purchase-1.4.0.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
+data=(out/'Zorykai-Purchase-1.4.1.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
 print('Pack SHA-1:',hashlib.sha1(data).hexdigest())
