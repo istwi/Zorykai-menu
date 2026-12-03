@@ -1,0 +1,20 @@
+{
+  "unitTests": 70,
+  "unitFailures": 0,
+  "purchaseChecks": 65,
+  "financialScenarios": 36,
+  "nativeServerExit": 0,
+  "minecraft": "1.21.1",
+  "fabricLoader": "0.17.2",
+  "java": "21",
+  "cobblemon": "1.8.3",
+  "impactor": "5.3.5",
+  "luckPerms": "5.4.140",
+  "jarSha256": "f27e196d0dbf57fd493826d2f301d63d5a19ee415649d6b02fb0eb18c394ce1d",
+  "compatibleResourcePack": "1.4.7",
+  "chatChecks": {
+    "systemChatPackets": 30,
+    "staleSelectionWarnings": 0,
+    "insufficientFundsMessages": 2
+  }
+}

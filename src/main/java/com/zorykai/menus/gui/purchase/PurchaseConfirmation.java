@@ -34,7 +34,7 @@ public final class PurchaseConfirmation {
  public static boolean acceptClick(ServerPlayerEntity player,int sync,int revision){
   var state=ACTIVE.get(player.getUuid());if(state==null||player.currentScreenHandler!=state.screen||sync!=state.screen.syncId)return true;
   if(revision<state.quoteRevision||revision>state.screen.getRevision()){
-   state.screen.syncState();state.app.literal(player,"<yellow>A seleção foi atualizada. Confira a quantidade e confirme novamente.");return false;
+   state.screen.syncState();return false;
   }
   return true;
  }

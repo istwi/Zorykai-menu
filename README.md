@@ -1,3 +1,7 @@
+# ZorykaiMenus1.4.8 — proteção de cliques silenciosa
+
+[Baixar JAR](dist/v1.4.8/zorykaimenus-1.4.8.jar) · [Instalação e validação](docs/purchase-confirmation/SILENT-GUARD-1.4.8.md). Mantém o bloqueio de cliques atrasados e remove somente o aviso amarelo. Usa o mesmo pack1.4.7.
+
 # ZorykaiMenus1.4.7 — ícones alinhados ao realce nativo
 
 [Baixar JAR](dist/v1.4.7/zorykaimenus-1.4.7.jar) · [Pack com Breed](dist/v1.4.7/combined/Zorykai-Breed-Purchase-1.4.7.zip) · [Instalação e limites do realce](docs/purchase-confirmation/HOVER-1.4.7.md). Remove os modelos deslocados, aproxima Máximo do baú e ajusta os textos aos ícones nativos.
