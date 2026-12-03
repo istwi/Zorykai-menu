@@ -69,27 +69,38 @@ im=Image.new('RGBA',(256,256),(0,0,0,0));d=ImageDraw.Draw(im)
 d.rectangle((0,0,175,125),fill='#111111');d.rectangle((1,1,174,124),fill='#555555');d.rectangle((2,2,173,123),fill=DARK)
 d.line((3,3,172,3),fill='#ffffff');d.line((3,3,3,122),fill='#ffffff')
 d.line((4,123,173,123),fill='#777777');d.line((173,4,173,123),fill='#777777')
-text(im,((176-width('Confirmar compra'))//2,6),'Confirmar compra','#404040')
+text(im,((176-width('Confirmar compra'))//2,6),'Confirmar compra','#303030')
+d.line((7,14,168,14),fill='#929292');d.line((7,15,168,15),fill='#ffffff')
 def bevel(rect,raised=True):
  x1,y1,x2,y2=rect
  d.rectangle(rect,fill='#bcbcbc' if raised else '#8b8b8b')
- top,bottom=('#ffffff','#555555') if raised else ('#373737','#ffffff')
+ if raised:
+  for y in range(y1+1,y2):
+   shade=202-(y-y1)*18//max(1,y2-y1);d.line((x1+1,y,x2-1,y),fill=(shade,shade,shade,255))
+ top,bottom=('#373737','#373737') if raised else ('#373737','#ffffff')
  d.line((x1,y2,x1,y1,x2,y1),fill=top)
  d.line((x1,y2,x2,y2,x2,y1),fill=bottom)
  if raised:
+  d.line((x1+1,y2-2,x1+1,y1+1,x2-2,y1+1),fill='#ffffff')
   d.line((x1+1,y2-1,x2-1,y2-1,x2-1,y1+1),fill='#909090')
  else:
   d.line((x1+1,y2-1,x1+1,y1+1,x2-1,y1+1),fill='#686868')
 # Large 3x3 product frame; no redundant labels or financial indicator grid.
 bevel((7,17,60,70),False)
+# Recessed display with a three-pixel rim; the native item remains centered at (34,44).
+d.line((8,69,8,18,59,18),fill='#555555')
+d.line((9,68,9,19,58,19),fill='#717171')
+d.line((10,67,10,20,57,20),fill='#7c7c7c')
+d.line((9,68,58,68,58,19),fill='#a5a5a5')
+d.line((10,67,57,67,57,20),fill='#959595')
 for col,row,label in [(3,0,'-10'),(6,0,'-1'),(3,1,'+1'),(6,1,'+10')]:
  x,y=7+18*col,17+18*row
- bevel((x,y,x+53,y+17));text(im,(28+18*col,22+18*row),label,'#404040')
-bevel((61,53,168,70));text(im,(82,58),'Máximo','#404040')
+ bevel((x,y,x+52,y+16));text(im,(x+19+(34-width(label))//2,22+18*row),label,'#404040')
+bevel((61,53,167,70));text(im,(82,58),'Máximo','#404040')
 # Breathing room separates the product/quantity region from the final decisions.
 d.line((16,80,159,80),fill='#a0a0a0');d.line((16,81,159,81),fill='#ffffff')
-for first,label in [(0,'Voltar'),(3,'Comprar'),(6,'Cancelar')]:
- x=7+18*first;bevel((x,89,x+53,124))
+for first,label in [(0,'Comprar'),(3,'Cancelar'),(6,'Voltar')]:
+ x=7+18*first;bevel((x,89,x+52,124))
  text(im,(x+(54-width(label))//2,94),label,'#404040')
 ICON_SLOTS=[10,3,6,12,15,21,46,49,52]
 for x1,y1,x2,y2,label in LABELS:
@@ -104,10 +115,10 @@ save_json(PACK/f'assets/{NS}/font/ui.json',{'providers':[{'type':'space','advanc
 icon=Image.new('RGBA',(64,64),DARK);ImageDraw.Draw(icon).rounded_rectangle((2,2,61,61),radius=6,outline=BLUE,width=2);text(icon,(29,28),'Z',LIGHT);icon.save(PACK/'pack.png')
 preview=im.crop((0,0,176,126)).resize((1056,756),Image.Resampling.NEAREST)
 preview.save(ROOT/'docs/purchase-preview.png')
-out=ROOT/'dist/v1.4.2';out.mkdir(parents=True,exist_ok=True)
-with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.2.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+out=ROOT/'dist/v1.4.3';out.mkdir(parents=True,exist_ok=True)
+with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.3.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
  for f in sorted(PACK.rglob('*')):
   if f.is_file():
    info=zipfile.ZipInfo(f.relative_to(PACK).as_posix(),(2026,12,3,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o644<<16;z.writestr(info,f.read_bytes())
-data=(out/'Zorykai-Purchase-1.4.2.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
+data=(out/'Zorykai-Purchase-1.4.3.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
 print('Pack SHA-1:',hashlib.sha1(data).hexdigest())

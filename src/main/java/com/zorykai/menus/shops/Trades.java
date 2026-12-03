@@ -11,14 +11,21 @@ import java.util.*;
 import java.math.*;
 import static com.zorykai.menus.config.Json.*;
 public final class Trades {
- private final ZorykaiMenus app;private final Journal journal;private final Set<UUID> running=new HashSet<>();
+ private final ZorykaiMenus app;private final Journal journal;private final Set<UUID> running=new HashSet<>();private final Map<String,Runnable> completions=new HashMap<>();
  public Trades(ZorykaiMenus a,Journal j){app=a;journal=j;}
  public int pending()throws Exception{return journal.count();}
  public void submit(ServerPlayerEntity p,String shopId,String productId,boolean sell,int quantity,long revision){
   submit(p,shopId,productId,sell,quantity,revision,null);
  }
  public void submit(ServerPlayerEntity p,String shopId,String productId,boolean sell,int quantity,long revision,java.math.BigDecimal expectedTotal){
-  UUID id=p.getUuid();boolean ownsLock=false;try{
+  submitInternal(p,shopId,productId,sell,quantity,revision,expectedTotal,null);
+ }
+ public void purchaseKeepingOpen(ServerPlayerEntity p,String shopId,String productId,int quantity,long revision,BigDecimal expectedTotal,Runnable settled){
+  submitInternal(p,shopId,productId,false,quantity,revision,expectedTotal,settled);
+ }
+ private void settled(JsonObject tx){var callback=completions.remove(str(tx,"id",""));if(callback!=null)try{callback.run();}catch(RuntimeException e){app.LOG.error("Falha ao atualizar confirmação após transação concluída",e);}}
+ private void submitInternal(ServerPlayerEntity p,String shopId,String productId,boolean sell,int quantity,long revision,BigDecimal expectedTotal,Runnable settled){
+  UUID id=p.getUuid();boolean ownsLock=false;String transactionId=null;try{
    if(running.contains(id))return;
    var pending=journal.get(id);
    if(pending!=null){
@@ -37,7 +44,7 @@ public final class Trades {
    JsonObject product=null;for(var e:arr(shop,"products"))if(str(e.getAsJsonObject(),"id","").equals(productId)){product=e.getAsJsonObject();break;}
    if(product==null||!product.has(sell?"sell":"buy"))throw new IllegalArgumentException("produto indisponível");
    validateAccess(p,shop,product,sell);
-   if(quantity<1||quantity>app.pricing.limit(product))throw new IllegalArgumentException("quantidade inválida");
+   if(quantity<1||quantity>app.pricing.limit(product)||(!sell&&quantity>64))throw new IllegalArgumentException("quantidade inválida");
    var unit=ItemsJson.read(app.server,obj(product,"item"));var plan=sell?InventoryPlan.remove(p.getInventory().main,unit,quantity):InventoryPlan.add(p.getInventory().main,unit,quantity);
    if(plan==null)throw new IllegalArgumentException(sell?"itens elegíveis insuficientes":"inventário cheio");
    var quote=app.pricing.quote(p,shopId,shop,product,sell,quantity);
@@ -46,15 +53,15 @@ public final class Trades {
    tx.addProperty("shop",shopId);tx.addProperty("product",productId);tx.addProperty("revision",revision);
    tx.addProperty("currency",str(snapshot.economy(),"currency","impactor:dollars"));tx.addProperty("total",quote.total().toPlainString());tx.addProperty("effectiveUnit",quote.effectiveUnit().toPlainString());tx.addProperty("originalTotal",quote.originalTotal().toPlainString());tx.addProperty("discountPercent",quote.discountPercent().toPlainString());tx.add("item",ItemsJson.write(app.server,unit));
    if(sell){var rule=com.zorykai.menus.market.MarketPolicy.of(shop,product);if(rule.isPresent()){tx.addProperty("marketKey",com.zorykai.menus.market.Market.key(shopId,productId));tx.add("marketPolicy",rule.get().json());}}
-   stage(tx,"PREPARED");running.add(id);ownsLock=true;
+   stage(tx,"PREPARED");running.add(id);ownsLock=true;transactionId=str(tx,"id","");if(settled!=null)completions.put(transactionId,settled);
    if(!TradeEvents.before(TradeEvents.snapshot(tx))){finish(tx,false,"operação cancelada por integração");return;}
-   p.closeHandledScreen();
+   if(sell||settled==null)p.closeHandledScreen();
    if(sell){inventoryIntent(p,tx,plan,"REMOVE_INTENT");stage(tx,"ITEMS_REMOVED");credit(tx);}else debit(tx);
   }catch(Exception e){
-   if(ownsLock)running.remove(id);
+   if(ownsLock){running.remove(id);completions.remove(transactionId);}
    if(!ownsLock&&e instanceof IllegalArgumentException)failure(p,e.getMessage());
    else app.LOG.error("Erro interno na transação de {} na loja {} produto {}",id,shopId,productId,e);
-  }
+  }finally{if(!ownsLock&&settled!=null)settled.run();}
  }
  public void validateAccess(ServerPlayerEntity p,JsonObject shop,JsonObject product,boolean sell){
   var permissions=app.catalog.get().permissions();for(String key:List.of("use","shop",sell?"sell":"buy"))if(!Permissions.has(p,str(permissions,key,"zorykaimenus."+key),true))throw new IllegalArgumentException("sem permissão");
@@ -105,11 +112,13 @@ public final class Trades {
   if(!journal.complete(tx,success,System.currentTimeMillis()))return;if(success)TradeEvents.confirmed(TradeEvents.snapshot(tx));UUID id=UUID.fromString(str(tx,"player",""));running.remove(id);var p=app.server.getPlayerManager().getPlayer(id);
   app.LOG.info("Operação {} concluída: player={}, venda={}, quantidade={}, total={}, sucesso={}",str(tx,"id",""),id,bool(tx,"sell",false),num(tx,"quantity",0),str(tx,"total",""),success);
   if(p!=null){if(success){app.message(p,"success",Map.of("quantity",str(tx,"quantity",""),"total",str(tx,"total","")));app.menus.sound(p,str(app.catalog.get().messages(),bool(tx,"sell",false)?"sellSound":"buySound","minecraft:entity.experience_orb.pickup"));}else failure(p,reason);}
+  settled(tx);
  }
  private void uncertain(JsonObject tx,Throwable error){
   UUID id=UUID.fromString(str(tx,"player",""));
   running.remove(id);
   var p=app.server.getPlayerManager().getPlayer(id);
+  completions.remove(str(tx,"id",""));
   logTradeFailure(tx,id,p,error);
  }
 

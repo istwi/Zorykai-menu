@@ -1,3 +1,7 @@
+# ZorykaiMenus 1.4.3 — até 64 unidades e compras sem fechar
+
+[Baixar JAR](dist/v1.4.3/zorykaimenus-1.4.3.jar) · [Pack com Breed](dist/v1.4.3/combined/Zorykai-Breed-Purchase-1.4.3.zip) · [Instalação e regras](docs/purchase-confirmation/REPEAT-1.4.3.md). Comprar à esquerda, Cancelar no centro e Voltar à direita; moldura do produto com profundidade.
+
 # Pack de compra 1.4.2 — acabamento refinado
 
 [Instalação e novo SHA-1](docs/purchase-confirmation/POLISH-1.4.2.md). Usa o mesmo JAR 1.4.1; somente a textura foi alterada.

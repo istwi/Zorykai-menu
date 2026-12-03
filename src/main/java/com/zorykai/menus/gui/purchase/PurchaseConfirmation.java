@@ -20,7 +20,7 @@ import static com.zorykai.menus.config.Json.*;
 /** Purchase-only presentation. All financial side effects still pass through the existing Trades journal. */
 public final class PurchaseConfirmation {
  private static final Map<UUID,PurchaseConfirmation> ACTIVE=new HashMap<>();
- public static final int PRODUCT=10,MAXIMUM=21,BACK=46,CONFIRM=49,CANCEL=52;
+ public static final int PRODUCT=10,MAXIMUM=21,BACK=52,CONFIRM=46,CANCEL=49;
  public static final int[] DELTAS={3,6,12,15};
  private final ZorykaiMenus app;private final ServerPlayerEntity player;private final Menus.Location parent;private final JsonObject product;private final long revision;
  private LockedMenu screen;private int quantity,quoteRevision;private long renderedSelection=-1;private long selection;private boolean balancePending,submitted,maximumSelected;private BigDecimal balance;private PriceEngine.Quote quote;
@@ -46,7 +46,7 @@ public final class PurchaseConfirmation {
   try{app.trades.validateAccess(player,app.catalog.get().shops().get(parent.id()),product,false);return true;}
   catch(RuntimeException e){app.message(player,"denied",Map.of());return false;}
  }
- private void select(long requested){quantity=PurchaseQuantity.clamp(requested,app.pricing.limit(product));quote=app.pricing.quote(player,parent.id(),app.catalog.get().shops().get(parent.id()),product,false,quantity);selection++;}
+ private void select(long requested){quantity=PurchaseQuantity.clamp(requested,Math.min(64,app.pricing.limit(product)));quote=app.pricing.quote(player,parent.id(),app.catalog.get().shops().get(parent.id()),product,false,quantity);selection++;}
  private void choose(long requested){if(!valid())return;select(requested);maximumSelected=false;render();}
  private void refresh(){if(valid())requestBalance(false);}
  private void requestBalance(boolean maximum){
@@ -59,7 +59,7 @@ public final class PurchaseConfirmation {
    if(maximum&&requested==selection){
     if(error!=null){app.literal(player,"<red>Não foi possível consultar o saldo. Nenhuma cobrança foi feita.");render();return;}
     try{
-     var unit=ItemsJson.read(player.getServer(),obj(product,"item"));int limit=app.pricing.limit(product),capacity=InventoryPlan.capacity(player.getInventory().main,unit,limit);
+     var unit=ItemsJson.read(player.getServer(),obj(product,"item"));int limit=Math.min(64,app.pricing.limit(product)),capacity=InventoryPlan.capacity(player.getInventory().main,unit,limit);
      int max=PriceEngine.maximum(value,capacity,limit,n->app.pricing.quote(player,parent.id(),app.catalog.get().shops().get(parent.id()),product,false,n).total());
      if(max==0){app.literal(player,"<yellow>Sem saldo ou espaço para uma unidade. Nenhuma cobrança foi feita.");render();return;}select(max);maximumSelected=true;
     }catch(RuntimeException e){app.literal(player,"<red>Compra máxima indisponível. Nenhuma cobrança foi feita.");}
@@ -88,14 +88,13 @@ public final class PurchaseConfirmation {
   // Detached, locked display copy: its count is the order quantity, not a deliverable stack.
   // Real delivery still uses InventoryPlan and legal native stack sizes, never this display copy.
   display.set(DataComponentTypes.CUSTOM_NAME,Texts.text(str(product,"name",item.getName().getString()),player,balance));display.set(DataComponentTypes.LORE,new LoreComponent(lore.stream().map(v->Texts.text(v,player,balance)).toList()));screen.button(PRODUCT,display,null);
-  // SimpleInventory clamps insertion to 64. Restore the order count on the locked display only.
-  screen.getInventory().getStack(PRODUCT).setCount(quantity);
+
   group(MAXIMUM,6,button(Items.CHEST,"<blue><bold>Comprar máximo",List.of("<gray>Considera saldo, desconto VIP, limite,","<gray>espaço, pilhas e componentes do produto.","<gray>Seleciona sem comprar. Confirme depois."),maximumSelected),b->requestBalance(true));
   int[] deltas={-10,-1,1,10};
-  for(int i=0;i<4;i++){int delta=deltas[i];var ball=registered(delta<0?"cobblemon:poke_ball":"cobblemon:friend_ball",delta<0?Items.RED_DYE:Items.LIME_DYE);group(DELTAS[i],3,button(ball,"<white><bold>"+(delta>0?"+":"")+delta,List.of("<gray>Altera a quantidade sem fechar a tela.","<gray>Mínimo 1; máximo "+app.pricing.limit(product)),false),b->choose((long)quantity+delta));}
-  action(0,button(registered("cobblemon:eject_button",Items.ARROW),"<blue>Voltar",List.of("<gray>Volta à mesma página da loja.","<gray>Nenhuma cobrança."),false),b->{if(valid())app.menus.open(player,true,parent.id(),parent.page(),false);});
-  action(3,button(Items.LIME_CONCRETE,"<green><bold>Confirmar compra",List.of("<white>"+quantity+" unidade(s) · $"+Texts.money(quote.total()),"<gray>Esta ação efetua o débito.","<gray>Saldo, preço, permissões e espaço serão validados."),false),b->{if(!valid())return;submitted=true;app.trades.submit(player,parent.id(),str(product,"id",""),false,quantity,revision,quote.total());if(player.currentScreenHandler==screen)submitted=false;});
-  action(6,button(Items.RED_CONCRETE,"<red>Cancelar",List.of("<gray>Fecha sem comprar nem cobrar."),false),b->player.closeHandledScreen());
+  for(int i=0;i<4;i++){int delta=deltas[i];var ball=registered(delta<0?"cobblemon:poke_ball":"cobblemon:friend_ball",delta<0?Items.RED_DYE:Items.LIME_DYE);group(DELTAS[i],3,button(ball,"<white><bold>"+(delta>0?"+":"")+delta,List.of("<gray>Altera a quantidade sem fechar a tela.","<gray>Mínimo 1; máximo "+Math.min(64,app.pricing.limit(product))),false),b->choose((long)quantity+delta));}
+  action(6,button(registered("cobblemon:eject_button",Items.ARROW),"<blue>Voltar",List.of("<gray>Volta à mesma página da loja.","<gray>Nenhuma cobrança."),false),b->{if(valid())app.menus.open(player,true,parent.id(),parent.page(),false);});
+  action(0,button(Items.LIME_CONCRETE,"<green><bold>Confirmar compra",List.of("<white>"+quantity+" unidade(s) · $"+Texts.money(quote.total()),"<gray>Esta ação efetua o débito.","<gray>Saldo, preço, permissões e espaço serão validados."),false),b->{if(!valid())return;submitted=true;app.trades.purchaseKeepingOpen(player,parent.id(),str(product,"id",""),quantity,revision,quote.total(),()->{if(player.currentScreenHandler!=screen)return;submitted=false;if(!valid())return;select(quantity);render();requestBalance(false);});});
+  action(3,button(Items.RED_CONCRETE,"<red>Cancelar",List.of("<gray>Fecha sem comprar nem cobrar."),false),b->player.closeHandledScreen());
   screen.sendContentUpdates();
   if(renderedSelection!=selection){quoteRevision=screen.getRevision();renderedSelection=selection;}
  }
