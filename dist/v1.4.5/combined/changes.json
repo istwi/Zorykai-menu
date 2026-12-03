@@ -1,0 +1,10 @@
+{
+  "changedFiles": [
+    "assets/zorykaimenus_purchase/textures/gui/purchase_confirm.png"
+  ],
+  "originalBreedFilesPreserved": 2033,
+  "serverJar": "1.4.4",
+  "footerIconPositionsUnchanged": true,
+  "footerLabelsMovedUpPixels": 3,
+  "productAndMaximumBottomY": 73
+}

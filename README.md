@@ -1,3 +1,7 @@
+# Pack1.4.5 — quadro do produto alinhado ao Máximo
+
+[Download e instalação](docs/purchase-confirmation/TOP-ALIGNMENT-1.4.5.md). Usa o mesmo JAR1.4.4; somente a textura mudou.
+
 # ZorykaiMenus 1.4.4 — bordas e alinhamento corrigidos
 
 [Baixar JAR](dist/v1.4.4/zorykaimenus-1.4.4.jar) · [Pack com Breed](dist/v1.4.4/combined/Zorykai-Breed-Purchase-1.4.4.zip) · [Instalação](docs/purchase-confirmation/ALIGNMENT-1.4.4.md). Moldura nativa preservada, ícones do rodapé afastados da borda e conjunto Máximo centralizado.
