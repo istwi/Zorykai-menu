@@ -2,6 +2,8 @@
 
 [Baixar JAR 1.4.0](dist/v1.4.0/zorykaimenus-1.4.0.jar) · [Resource pack](dist/v1.4.0/Zorykai-Purchase-1.4.0.zip) · [Instalação, SHA-1 e fallback](docs/purchase-confirmation/README.md).
 
+Já usa o pack do Breed? [ZIP combinado e configuração dos dois mods](docs/purchase-confirmation/COMBINED-BREED.md). Todos os arquivos originais foram preservados.
+
 Novo painel azul apenas em **Confirmar compra**, com quantidade na mesma tela, máximo por saldo/espaço/componentes e brilho de seleção. Fontes/texturas em namespace próprio, sem sobrescrever baús, inventário ou assets de outros mods. Valores financeiros nos tooltips nativos. Confirmação de venda e serviço financeiro preservados da versão mais recente `1.3.5-shopfix.3`.
 
 # ZorykaiMenus 1.3.5 — acesso por aliases/console e correção de cargo

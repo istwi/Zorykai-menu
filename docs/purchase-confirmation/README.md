@@ -28,6 +28,10 @@ quando registrados. Sem eles, os controles usam itens vanilla. O produto é uma 
 do item realmente comprado, com seus componentes, não uma representação configurada
 independente. Apenas a cópia de exibição recebe nome/lore da interface.
 
+## Já usa o pack do Breed?
+
+Use o [pack combinado e o passo a passo de UUID compartilhado](COMBINED-BREED.md), em vez de oferecer dois ZIPs.
+
 ## Instalar o resource pack no servidor
 
 O ZIP é um pack vanilla completo, **pack_format 34**, sem OptiFine ou mod cliente.
