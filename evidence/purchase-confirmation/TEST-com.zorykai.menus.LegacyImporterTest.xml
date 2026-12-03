@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.zorykai.menus.LegacyImporterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-03T02:48:52.669Z" hostname="b317a90efa00" time="0.491">
+  <properties/>
+  <testcase name="preservesEveryOriginalPriceIdComponentAndSlot()" classname="com.zorykai.menus.LegacyImporterTest" time="0.309"/>
+  <testcase name="removesConfirmedObsoleteShopLinkWithoutChangingSource()" classname="com.zorykai.menus.LegacyImporterTest" time="0.085"/>
+  <testcase name="conversionIsRepeatableAndConditionsFailClosed()" classname="com.zorykai.menus.LegacyImporterTest" time="0.096"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

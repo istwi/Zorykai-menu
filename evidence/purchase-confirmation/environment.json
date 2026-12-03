@@ -1,0 +1,41 @@
+{
+  "minecraft": "1.21.1",
+  "fabricLoader": "0.17.2",
+  "java": "21.0.13",
+  "junit": 70,
+  "purchaseChecks": 54,
+  "financialChecks": 36,
+  "realProtocolClients": 1,
+  "renderedClient": false,
+  "baseCommit": "74ab8e944489c6a8b07498f043101e8f75b0f6f2",
+  "mods": [
+    {
+      "file": "Impactor-Fabric-5.3.5+1.21.1.jar",
+      "sha256": "02312d1b101e67f9d2a0476ad6aafabb0b4cabab787f85ecf871ffce8d59f8a9"
+    },
+    {
+      "file": "LuckPerms-Fabric-5.4.140.jar",
+      "sha256": "3e17d490f87761c174478f68860367610a473ff5c2a9a9daad608773bf0e81bc"
+    },
+    {
+      "file": "purchase-checks.jar",
+      "sha256": "2f60987c2d342b9063516fedb8898b988b405cf58a6aeda3d712008d9e742db8"
+    },
+    {
+      "file": "cobblemon.jar",
+      "sha256": "4bc3b09d25b93b74a5822dc35b06bd6f5fa8bae36ed43a8d2b3904156a61269c"
+    },
+    {
+      "file": "fabric-api.jar",
+      "sha256": "cc531256ecce945b65b179bcedc45ca40b69d7364b95448d255270bb6fccaac8"
+    },
+    {
+      "file": "zorykaimenus.jar",
+      "sha256": "449dc29506d3c2e603009fd0b9a0bab3c010e1bbd6b9b655fdf775fdec6c4fa9"
+    },
+    {
+      "file": "placeholder-api-2.4.2+1.21.jar",
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443"
+    }
+  ]
+}

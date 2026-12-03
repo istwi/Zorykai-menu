@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.zorykai.menus.PurchaseQuantityTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-03T02:48:54.009Z" hostname="b317a90efa00" time="0.04">
+  <properties/>
+  <testcase name="clampsQuickToProductLimit()" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.001"/>
+  <testcase name="[1] 32, -10, 22" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.012"/>
+  <testcase name="[2] 32, -1, 31" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.0"/>
+  <testcase name="[3] 32, 1, 33" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.001"/>
+  <testcase name="[4] 32, 10, 42" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.0"/>
+  <testcase name="[5] 1, -10, 1" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.001"/>
+  <testcase name="[6] 1, -1, 1" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.002"/>
+  <testcase name="[7] 64, 10, 64" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.001"/>
+  <testcase name="[8] 64, 1, 64" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.0"/>
+  <testcase name="[1] 1, 1" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.002"/>
+  <testcase name="[2] 16, 16" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.001"/>
+  <testcase name="[3] 32, 32" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.0"/>
+  <testcase name="[4] 64, 64" classname="com.zorykai.menus.PurchaseQuantityTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

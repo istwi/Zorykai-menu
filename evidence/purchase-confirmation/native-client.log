@@ -1,0 +1,15 @@
+CLIENT_LOGIN
+BAD_PACKET 116 5043 74001020636f62626c656d6f6e3a6361746368696e672f726f6f745f63617463
+PartialReadError: Read error for undefined : Missing characters in string, found size is 5043 expected size was 5113
+    at new ExtendableError (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/utils.js:63:13)
+    at new PartialReadError (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/utils.js:70:5)
+    at Object.string (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:106:15)
+    at eval (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:615:57)
+    at eval (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:619:19)
+    at eval (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:621:17)
+    at eval (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:626:15)
+    at eval (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:628:13)
+    at Object.SlotComponent (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:719:9)
+    at eval (eval at compile (/workspace/Shirokai-Pass/tools/smoke/node_modules/protodef/src/compiler.js:262:12), <anonymous>:956:49)
+Chunk size is 32 but only 11 was read ; partial packet : {"name":"set_slot","params":{"windowId":0,"stateId":9,"slot":36,"item":{"itemCount":1,"itemId":1623,"addedComponentCount":1,"removedComponentCount":0,"components":[{"type":63}],"removeComponents":[]}}}; buffer :150009002401d70c01003f0a0800046d6f7665000a73696c76657277696e6400
+CLIENT_END

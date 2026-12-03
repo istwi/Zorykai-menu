@@ -119,6 +119,7 @@ public final class Menus {
  public void confirm(ServerPlayerEntity p,Location parent,JsonObject product,boolean sell,int quantity,long revision){
   if(app.catalog.get().revision()!=revision)return;
   if(!Permissions.has(p,str(app.catalog.get().permissions(),sell?"sell":"buy","zorykaimenus."+(sell?"sell":"buy")),true)||!allowed(p,product,"")){app.message(p,"denied",Map.of());return;}
+  if(!sell){com.zorykai.menus.gui.purchase.PurchaseConfirmation.open(app,p,parent,product,quantity,revision);return;}
   int q=Math.max(1,Math.min(app.pricing.limit(product),quantity));
   var frozen=app.pricing.quote(p,parent.id,app.catalog.get().shops().get(parent.id),product,sell,q);
   LockedMenu m=display(p,6,sell?"<aqua>Confirmar venda":"<aqua>Confirmar compra",null);

@@ -7,5 +7,9 @@
   "cobblemon": {
     "enabled": true,
     "fallback": "N/D"
+  },
+  "purchaseConfirmation": {
+    "resourcePackEnabled": true,
+    "resourcePackId": "b052456f-b276-40e5-9dfc-622d67f4697f"
   }
 }

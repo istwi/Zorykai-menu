@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.zorykai.menus.shops.DeliveryReviewTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-03T02:48:54.100Z" hostname="b317a90efa00" time="0.019">
+  <properties/>
+  <testcase name="oldDeliveryDoesNotBlockNewPurchaseAndCannotBeRefundedTwice()" classname="com.zorykai.menus.shops.DeliveryReviewTest" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.zorykai.menus.RankTextTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-03T02:48:54.050Z" hostname="b317a90efa00" time="0.038">
+  <properties/>
+  <testcase name="expandedLegacyHexAndRegularMiniMessageStillWork()" classname="com.zorykai.menus.RankTextTest" time="0.029"/>
+  <testcase name="sectionAndMiniMessageMixedPrefixDoesNotFallBackToLiteralBold()" classname="com.zorykai.menus.RankTextTest" time="0.001"/>
+  <testcase name="literalAmpersandsStayLiteral()" classname="com.zorykai.menus.RankTextTest" time="0.001"/>
+  <testcase name="ampersandAndHexFormatsAreSupported()" classname="com.zorykai.menus.RankTextTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

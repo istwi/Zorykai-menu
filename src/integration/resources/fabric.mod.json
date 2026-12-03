@@ -7,6 +7,7 @@
   "entrypoints": {
     "main": [
       "com.zorykai.menus.checks.Checks",
+      "com.zorykai.menus.checks.PurchaseChecks",
       "com.zorykai.menus.checks.CompatChecks",
       "com.zorykai.menus.checks.UpgradeChecks",
       "com.zorykai.menus.checks.AbsenceChecks",

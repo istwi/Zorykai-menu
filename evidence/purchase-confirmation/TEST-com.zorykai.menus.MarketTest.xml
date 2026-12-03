@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.zorykai.menus.MarketTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-03T02:48:53.163Z" hostname="b317a90efa00" time="0.615">
+  <properties/>
+  <testcase name="floorCapsPressureAndOfflineIdleRecovers()" classname="com.zorykai.menus.MarketTest" time="0.004"/>
+  <testcase name="batchMatchesHighPrecisionReference()" classname="com.zorykai.menus.MarketTest" time="0.144"/>
+  <testcase name="splittingCannotIncreaseRevenue()" classname="com.zorykai.menus.MarketTest" time="0.384"/>
+  <testcase name="recoveryUsesFullIntervalsAndEachSaleRestartsIdleClock()" classname="com.zorykai.menus.MarketTest" time="0.002"/>
+  <testcase name="quantityLowersItsOwnPriceAndNextSale()" classname="com.zorykai.menus.MarketTest" time="0.002"/>
+  <testcase name="smallPricesAndClockRollbackRemainSafe()" classname="com.zorykai.menus.MarketTest" time="0.002"/>
+  <testcase name="invalidAndUnknownRulesRejected()" classname="com.zorykai.menus.MarketTest" time="0.003"/>
+  <testcase name="separateProductsAndShopsRemainIndependent()" classname="com.zorykai.menus.MarketTest" time="0.028"/>
+  <testcase name="badSettlementRollsBackPendingAndMarketTogether()" classname="com.zorykai.menus.MarketTest" time="0.015"/>
+  <testcase name="onlyExplicitlySelectedProductsEnableMarket()" classname="com.zorykai.menus.MarketTest" time="0.002"/>
+  <testcase name="productReservationSurvivesRestartAndBlocksOtherPlayer()" classname="com.zorykai.menus.MarketTest" time="0.023"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

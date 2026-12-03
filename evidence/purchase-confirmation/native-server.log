@@ -1,0 +1,449 @@
+Unpacking 1.21.1/server-1.21.1.jar (versions:1.21.1) to versions/1.21.1/server-1.21.1.jar
+Unpacking com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar (libraries:com.github.oshi:oshi-core:6.4.10) to libraries/com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar
+Unpacking com/google/code/gson/gson/2.10.1/gson-2.10.1.jar (libraries:com.google.code.gson:gson:2.10.1) to libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+Unpacking com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar (libraries:com.google.guava:failureaccess:1.0.1) to libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar
+Unpacking com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (libraries:com.google.guava:guava:32.1.2-jre) to libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar
+Unpacking com/mojang/authlib/6.0.54/authlib-6.0.54.jar (libraries:com.mojang:authlib:6.0.54) to libraries/com/mojang/authlib/6.0.54/authlib-6.0.54.jar
+Unpacking com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar (libraries:com.mojang:brigadier:1.3.10) to libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar
+Unpacking com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar (libraries:com.mojang:datafixerupper:8.0.16) to libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar
+Unpacking com/mojang/logging/1.2.7/logging-1.2.7.jar (libraries:com.mojang:logging:1.2.7) to libraries/com/mojang/logging/1.2.7/logging-1.2.7.jar
+Unpacking commons-io/commons-io/2.15.1/commons-io-2.15.1.jar (libraries:commons-io:commons-io:2.15.1) to libraries/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar
+Unpacking io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar (libraries:io.netty:netty-buffer:4.1.97.Final) to libraries/io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar
+Unpacking io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar (libraries:io.netty:netty-codec:4.1.97.Final) to libraries/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar
+Unpacking io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar (libraries:io.netty:netty-common:4.1.97.Final) to libraries/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar
+Unpacking io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar (libraries:io.netty:netty-handler:4.1.97.Final) to libraries/io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar
+Unpacking io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar (libraries:io.netty:netty-resolver:4.1.97.Final) to libraries/io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar
+Unpacking io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar (libraries:io.netty:netty-transport:4.1.97.Final) to libraries/io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar
+Unpacking io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar (libraries:io.netty:netty-transport-classes-epoll:4.1.97.Final) to libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.97.Final:linux-x86_64) to libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar
+Unpacking io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar (libraries:io.netty:netty-transport-native-epoll:4.1.97.Final:linux-aarch_64) to libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar
+Unpacking io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar (libraries:io.netty:netty-transport-native-unix-common:4.1.97.Final) to libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar
+Unpacking it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar (libraries:it.unimi.dsi:fastutil:8.5.12) to libraries/it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar
+Unpacking net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar (libraries:net.java.dev.jna:jna:5.14.0) to libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar
+Unpacking net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar (libraries:net.java.dev.jna:jna-platform:5.14.0) to libraries/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar
+Unpacking net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar (libraries:net.sf.jopt-simple:jopt-simple:5.0.4) to libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
+Unpacking org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar (libraries:org.apache.commons:commons-lang3:3.14.0) to libraries/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Unpacking org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-api:2.22.1) to libraries/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar
+Unpacking org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-core:2.22.1) to libraries/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar
+Unpacking org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar (libraries:org.apache.logging.log4j:log4j-slf4j2-impl:2.22.1) to libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar
+Unpacking org/joml/joml/1.10.5/joml-1.10.5.jar (libraries:org.joml:joml:1.10.5) to libraries/org/joml/joml/1.10.5/joml-1.10.5.jar
+Unpacking org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar (libraries:org.lz4:lz4-java:1.8.0) to libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar
+Unpacking org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar (libraries:org.slf4j:slf4j-api:2.0.9) to libraries/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[02:49:30] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.17.2
+[02:49:30] [main/INFO]: Fabric is preparing JARs on first launch, this may take a few seconds...
+[02:49:31] [main/INFO]: Loading 99 mods:
+	- cobblemon 1.8.3+1.21.1
+	   |-- com_ibm_icu_icu4j 71.1
+	   |-- fabric-language-kotlin 1.13.6+kotlin.2.2.20
+	   |    |-- org_jetbrains_kotlin_kotlin-reflect 2.2.20
+	   |    |-- org_jetbrains_kotlin_kotlin-stdlib 2.2.20
+	   |    |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.2.20
+	   |    |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.2.20
+	   |    |-- org_jetbrains_kotlinx_atomicfu-jvm 0.29.0
+	   |    |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.10.2
+	   |    |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.10.2
+	   |    |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.7.1
+	   |    |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.8.0
+	   |    |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.8.0
+	   |    |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.9.0
+	   |    |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.9.0
+	   |    \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.9.0
+	   |-- org_graalvm_js_js 22.3.0
+	   |-- org_graalvm_regex_regex 22.3.0
+	   |-- org_graalvm_sdk_graal-sdk 22.3.0
+	   |-- org_graalvm_truffle_truffle-api 22.3.0
+	   |-- org_mongodb_mongodb-driver-core 4.10.2
+	   \-- org_mongodb_mongodb-driver-sync 4.10.2
+	- fabric-api 0.116.6+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.71+b559734419
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-blockrenderlayer-v1 1.1.52+0af3f5a719
+	   |-- fabric-client-tags-api-v1 1.1.15+6573ed8c19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.5+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.11.1+a406e79519
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.5+6116a37819
+	   |-- fabric-data-generation-api-v1 20.2.33+37516cd619
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.13+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.2.0+3b3cb2e819
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-key-binding-api-v1 1.0.47+0af3f5a719
+	   |-- fabric-keybindings-v0 0.2.45+df3654b319
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-model-loading-api-v1 2.1.0+b4d813fc19
+	   |-- fabric-networking-api-v1 4.3.0+c7469b2119
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.14+248df81c19
+	   |-- fabric-registry-sync-v0 5.3.1+e3eddc2119
+	   |-- fabric-renderer-api-v1 3.4.1+b4d813fc19
+	   |-- fabric-renderer-indigo 1.7.1+c705a49c19
+	   |-- fabric-renderer-registries-v1 3.2.69+df3654b319
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-rendering-v0 1.1.72+df3654b319
+	   |-- fabric-rendering-v1 5.1.0+ab4c25a019
+	   |-- fabric-resource-conditions-api-v1 4.3.0+8dc279b119
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-api-v1 2.0.25+8b68f1c719
+	   |-- fabric-screen-handler-api-v1 1.3.90+b559734419
+	   |-- fabric-sound-api-v1 1.0.23+6573ed8c19
+	   |-- fabric-transfer-api-v1 5.4.3+c24bd99419
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabricloader 0.17.2
+	   \-- mixinextras 0.5.0
+	- impactor 5.3.5+1.21.1
+	   |-- adventure-platform-fabric 5.14.1
+	   |    |-- net_kyori_adventure-api 4.17.0
+	   |    |-- net_kyori_adventure-key 4.17.0
+	   |    |-- net_kyori_adventure-platform-api 4.3.3
+	   |    |-- net_kyori_adventure-text-logger-slf4j 4.17.0
+	   |    |-- net_kyori_adventure-text-minimessage 4.17.0
+	   |    |-- net_kyori_adventure-text-serializer-ansi 4.17.0
+	   |    |-- net_kyori_adventure-text-serializer-gson 4.17.0
+	   |    |-- net_kyori_adventure-text-serializer-json 4.17.0
+	   |    |-- net_kyori_adventure-text-serializer-plain 4.17.0
+	   |    |-- net_kyori_ansi 1.1.0
+	   |    |-- net_kyori_examination-api 1.3.0
+	   |    |-- net_kyori_examination-string 1.3.0
+	   |    \-- net_kyori_option 1.0.0
+	   |-- gooeylibs-api 3.1.0
+	   |-- impactor-command-api 5.3.1+1.21.1
+	   |    \-- cloud 2.0.0-beta.9
+	   |         |-- fabric-permissions-api-v0 0.3.1
+	   |         |-- io_leangen_geantyref_geantyref 1.3.15
+	   |         |-- org_incendo_cloud-brigadier 2.0.0-beta.9
+	   |         |-- org_incendo_cloud-core 2.0.0
+	   |         |-- org_incendo_cloud-minecraft-modded-common-fabric-repack_ 2.0.0-beta.9
+	   |         \-- org_incendo_cloud-services 2.0.0
+	   |-- net_kyori_adventure-api 4.17.0
+	   |-- net_kyori_adventure-key 4.17.0
+	   |-- net_kyori_adventure-nbt 4.17.0
+	   |-- net_kyori_adventure-text-logger-slf4j 4.17.0
+	   |-- net_kyori_adventure-text-minimessage 4.17.0
+	   |-- net_kyori_adventure-text-serializer-gson 4.17.0
+	   |-- net_kyori_adventure-text-serializer-json 4.17.0
+	   |-- net_kyori_adventure-text-serializer-legacy 4.17.0
+	   |-- net_kyori_adventure-text-serializer-plain 4.17.0
+	   |-- net_kyori_event-api 5.0.0-SNAPSHOT
+	   |-- net_kyori_examination-api 1.3.0
+	   |-- net_kyori_examination-string 1.3.0
+	   |-- org_incendo_cloud-annotations 2.0.0
+	   |-- org_incendo_cloud-minecraft-extras 2.0.0-beta.10
+	   |-- org_incendo_cloud-processors-common 1.0.0-rc.1
+	   \-- org_incendo_cloud-processors-confirmation 1.0.0-rc.1
+	- java 21
+	- luckperms 5.4.140
+	   \-- fabric-permissions-api-v0 0.3.1
+	- minecraft 1.21.1
+	- placeholder-api 2.4.2+1.21
+	- zorykaimenus 1.4.0
+	   \-- org_xerial_sqlite-jdbc 3.49.1.0
+	- zorykaimenus_checks 1.2.0
+[02:49:31] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspace/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.3+mixin.0.8.7/3e535042688d1265447e52ad86950b7d9678a5fa/sponge-mixin-0.16.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[02:49:31] [main/INFO]: Compatibility level set to JAVA_17
+[02:49:31] [main/INFO]: Compatibility level set to JAVA_21
+[02:49:32] [main/WARN]: Error loading class: juuxel/adorn/block/variant/BlockVariantSets (java.lang.ClassNotFoundException: juuxel/adorn/block/variant/BlockVariantSets)
+[02:49:32] [main/WARN]: @Mixin target juuxel.adorn.block.variant.BlockVariantSets was not found mixins.cobblemon-common.json:invoker.AdornRegisterInvoker from mod cobblemon
+[02:49:32] [main/WARN]: Error loading class: net/minecraft/class_1140 (java.lang.ClassNotFoundException: net/minecraft/class_1140)
+[02:49:32] [main/WARN]: @Mixin target net.minecraft.class_1140 was not found mixins.cobblemon-fabric.json:FabricSoundEngineMixin from mod cobblemon
+[02:49:32] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[02:49:38] [main/INFO]: Booting LaxPermissionValidator, permissions will be checked using Minecrafts permission level system, see https://minecraft.wiki/w/Permission_level
+[02:49:38] [main/INFO]: Launching Cobblemon 1.8.3 
+[02:49:38] [main/INFO]: Booting FabricPermissionValidator, permissions will be checked using fabric-permissions-api, see https://github.com/lucko/fabric-permissions-api
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:pokemon
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:empty_pokeball
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:boat
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:chest_boat
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:poke_bobber
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:generic_bedrock
+[02:49:39] [main/ERROR]: No data fixer registered for cobblemon:npc
+[02:49:40] [main/INFO]: Starting the Best Spawner...
+[02:49:40] [main/INFO]: Loaded 7 spawning condition types.
+[02:49:40] [main/INFO]: Loaded 6 spawnable position types.
+[02:49:40] [main/INFO]: Loaded 4 spawn detail types.
+[02:49:40] [Cobblemon Showdown/INFO]: Starting showdown service...
+[02:49:42] [Cobblemon Showdown/INFO]: Showdown has been started!
+[02:49:42] [main/INFO]: Note: Cobblemon data registries are only loaded once per server instance as Pokémon species are not safe to reload.
+[02:49:42] [main/INFO]: Registered the cobblemon:molang registry
+[02:49:42] [main/INFO]: Registered the cobblemon:species_features registry
+[02:49:42] [main/INFO]: Registered the cobblemon:global_species_features registry
+[02:49:42] [main/INFO]: Registered the cobblemon:species_feature_assignments registry
+[02:49:42] [main/INFO]: Registered the cobblemon:action_effects registry
+[02:49:42] [main/INFO]: Registered the cobblemon:moves registry
+[02:49:42] [main/INFO]: Registered the cobblemon:moveset_builders registry
+[02:49:42] [main/INFO]: Registered the cobblemon:abilities registry
+[02:49:42] [main/INFO]: Registered the cobblemon:behaviours registry
+[02:49:42] [main/INFO]: Registered the cobblemon:marks registry
+[02:49:42] [main/INFO]: Registered the cobblemon:species registry
+[02:49:42] [main/INFO]: Registered the cobblemon:species_additions registry
+[02:49:42] [main/INFO]: Registered the cobblemon:pokeballs registry
+[02:49:42] [main/INFO]: Registered the cobblemon:properties_tab_completion registry
+[02:49:42] [main/INFO]: Registered the cobblemon:party_pools registry
+[02:49:42] [main/INFO]: Registered the cobblemon:party_compositions registry
+[02:49:42] [main/INFO]: Registered the cobblemon:spawn_detail_presets registry
+[02:49:42] [main/INFO]: Registered the cobblemon:spawn_rules registry
+[02:49:42] [main/INFO]: Registered the cobblemon:mechanics registry
+[02:49:42] [main/INFO]: Registered the cobblemon:bag_items registry
+[02:49:42] [main/INFO]: Registered the cobblemon:held_items registry
+[02:49:42] [main/INFO]: Registered the cobblemon:dialogues registry
+[02:49:42] [main/INFO]: Registered the cobblemon:natural_materials registry
+[02:49:42] [main/INFO]: Registered the cobblemon:fossils registry
+[02:49:42] [main/INFO]: Registered the cobblemon:npc_preset registry
+[02:49:42] [main/INFO]: Registered the cobblemon:npc registry
+[02:49:42] [main/INFO]: Registered the cobblemon:dex_entries registry
+[02:49:42] [main/INFO]: Registered the cobblemon:dex_entry_additions registry
+[02:49:42] [main/INFO]: Registered the cobblemon:dexes registry
+[02:49:42] [main/INFO]: Registered the cobblemon:dex_additions registry
+[02:49:42] [main/INFO]: Registered the cobblemon:cosmetic_items registry
+[02:49:42] [main/INFO]: Registered the cobblemon:callbacks registry
+[02:49:42] [main/INFO]: Registered the cobblemon:unlockable_pc_box_wallpapers registry
+[02:49:42] [main/INFO]: Registered the cobblemon:starters registry
+[02:49:42] [main/INFO]: Registered the cobblemon:spawn_pool_world registry
+[02:49:42] [main/INFO]: Registered the cobblemon:pokerods registry
+[02:49:42] [main/INFO]: Registered the cobblemon:berries registry
+[02:49:42] [main/INFO]: Registered the cobblemon:habitat_pools registry
+[02:49:42] [main/INFO]: Registered the cobblemon:seasonings registry
+[02:49:42] [main/INFO]: Registered the cobblemon:pokemon_interactions registry
+[02:49:42] [main/INFO]: Registered the cobblemon:spawn_bait_effects registry
+[02:49:42] [main/INFO]: Registered the cobblemon:ride_settings registry
+[02:49:42] [main/INFO]: Registered the cobblemon:technical_machines registry
+[02:49:43] [main/INFO]: Initializing API...
+[02:49:43] [main/INFO]: Registering modules...
+[02:49:43] [main/INFO]: Registering commands...
+[02:49:43] [main/INFO]: Setting up schedulers...
+[02:49:43] [main/INFO]: Integrating with PlaceholderAPI...
+[02:49:43] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[02:49:44] [Yggdrasil Key Fetcher/ERROR]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to api.minecraftservices.com
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar:?]
+	at knot/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.net.UnknownHostException: api.minecraftservices.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:265) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:378) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?]
+	at knot/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar:?]
+	... 9 more
+[02:49:44] [main/INFO]: No existing world data, creating new world
+[02:49:44] [main/ERROR]: No key layers in MapLike[{}]
+[02:49:45] [main/INFO]: Loaded 2079 recipes
+[02:49:45] [main/INFO]: Loaded 2210 advancements
+[02:49:45] [main/INFO]: Loaded 11 server scripts and 1 client scripts
+[02:49:50] [main/INFO]: Loaded 936 moves
+[02:49:50] [main/INFO]: Loaded 314 abilities
+[02:49:50] [main/INFO]: Loaded 49 entity behaviours
+[02:49:50] [main/INFO]: Loaded 168 marks
+[02:49:51] [main/INFO]: Finished additions
+[02:49:52] [cobblemon Datafixer Bootstrap/INFO]: 6 Datafixer optimizations took 36 milliseconds
+[02:49:53] [main/INFO]: Loaded 1025 Pokémon species
+[02:49:53] [main/INFO]: Loaded 0 party compositions.
+[02:49:53] [main/INFO]: Loaded 28 spawn detail presets.
+[02:49:53] [main/INFO]: Starting dummy Showdown battle to force it to pre-load data.
+[02:49:54] [main/INFO]: Imported 266 held item IDs from showdown
+[02:49:54] [main/INFO]: Loaded 15 fossils
+[02:49:54] [main/INFO]: Loaded 8 callbacks and 0 client callbacks
+[02:49:56] [main/INFO]: Loaded 70 berries
+[02:49:56] [main/INFO]: Loaded 167 Pokémon interaction sets
+[02:50:00] [main/INFO]: Applied 985 biome modifications to 64 of 64 new biomes in 16.64 ms
+[02:50:00] [Server thread/INFO]: Initializing modules...
+[02:50:00] [Server thread/INFO]: Registering economy service (Provider: Impactor)
+[02:50:00] [Server thread/INFO]: Loading storage provider... [JSON]
+[02:50:00] [Server thread/WARN]: Couldn't find a suitable networking setup, no networking will be performed...
+[02:50:00] [Server thread/INFO]: Registering mail service (Provider: Impactor)
+[02:50:00] [Server thread/INFO]: Loading storage provider... [JSON]
+[02:50:00] [Server thread/INFO]: Calculating permissions service...
+[02:50:00] [Server thread/INFO]: Permissions » Selected "LuckPerms Permissions Service" (Provider: Impactor, Priority = 10)
+[02:50:00] [Server thread/INFO]: Firing placeholder registration event
+[02:50:00] [Server thread/INFO]: Initializing translations...
+
+[02:50:00] [Server thread/INFO]:         __    
+[02:50:00] [Server thread/INFO]:   |    |__)   LuckPerms v5.4.140
+[02:50:00] [Server thread/INFO]:   |___ |      Running on Fabric - fabric@0.116.6+1.21.1
+[02:50:00] [Server thread/INFO]: 
+[02:50:00] [Server thread/INFO]: Loading configuration...
+[02:50:00] [Server thread/INFO]: Loading storage provider... [H2]
+[02:50:01] [Server thread/INFO]: Loading internal permission managers...
+[02:50:01] [Server thread/INFO]: Performing initial data load...
+[02:50:01] [Server thread/INFO]: Successfully enabled. (took 557ms)
+[02:50:01] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[02:50:01] [Server thread/INFO]: Loading properties
+[02:50:01] [Server thread/INFO]: Default game type: SURVIVAL
+[02:50:01] [Server thread/INFO]: Generating keypair
+[02:50:01] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25971
+[02:50:01] [Server thread/INFO]: Using epoll channel type
+[02:50:01] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[02:50:01] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[02:50:01] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[02:50:01] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[02:50:01] [Server thread/INFO]: Preparing level "world"
+[02:50:02] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[02:50:02] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[02:50:02] [Server thread/INFO]: Time elapsed: 214 ms
+[02:50:02] [Server thread/INFO]: Done (1.098s)! For help, type "help"
+[02:50:02] [Server thread/INFO]: Optimizing spawn pools...
+[02:50:03] [Server thread/WARN]: Alias help não registrado: inválido ou conflito
+[02:50:03] [Server thread/INFO]: ZorykaiMenus 1.4.0: 17 menus, 33 lojas
+[02:50:03] [Server thread/INFO]: CrashAudit[/127.0.0.1:43294] logged in with entity id 1 at (-3.5, -60.0, 0.5)
+[02:50:03] [Server thread/ERROR]: .old File tm_moves for addfe7ba-e012-3a64-a090-61b75a849345 is corrupt or missing. Data is lost
+[02:50:03] [Server thread/ERROR]: .old File pokedex for addfe7ba-e012-3a64-a090-61b75a849345 is corrupt or missing. Data is lost
+[02:50:03] [Server thread/ERROR]: .old File cobblemonplayerdata for addfe7ba-e012-3a64-a090-61b75a849345 is corrupt or missing. Data is lost
+[02:50:03] [Server thread/INFO]: CrashAudit joined the game
+[02:50:05] [Server thread/INFO]: Operação 15a4fc9f-2a69-4b26-850e-c50cd988f13e concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=32, total=80.00, sucesso=true
+[02:50:07] [luckperms-command-executor/INFO]: [LP] Set zorykaimenus.discount.vipplus to true for crashaudit in context global.
+[02:50:07] [luckperms-command-executor/INFO]: [LP] Unset zorykaimenus.discount.vipplus for crashaudit in context global.
+[02:50:08] [Server thread/INFO]: Operação 631edc30-3ec8-4661-bba8-5f75c57e6dd2 concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=true
+[02:50:09] [Server thread/INFO]: Operação dfaafc1f-2d56-45ce-8948-8e84279d4914 concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=false
+[02:50:11] [zorykai-real-checks/INFO]: CHECK PASS: native menu 27 slots
+[02:50:11] [zorykai-real-checks/INFO]: CHECK PASS: all six native inventory sizes
+[02:50:11] [zorykai-real-checks/INFO]: CHECK PASS: all native inventory actions cannot extract icons
+[02:50:11] [luckperms-command-executor/INFO]: [LP] Set zorykaimenus.open to false for crashaudit in context global.
+[02:50:11] [zorykai-real-checks/INFO]: CHECK PASS: revoked menu permission rechecked on click
+[02:50:11] [luckperms-command-executor/INFO]: [LP] Unset zorykaimenus.open for crashaudit in context global.
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: next page
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: previous page
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: open shop action
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: purchase confirmation 54 slots
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: active confirmation rejects shift drag swap throw clone
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: quick quantity 16 and exact total40
+[02:50:12] [Server thread/INFO]: Operação 878830fe-66e9-4c8d-97e1-f4d1816e81ad concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=16, total=40.00, sucesso=true
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: real Impactor purchase exact balance and16items
+[02:50:12] [Server thread/INFO]: Operação 11579250-2d15-4302-b9c4-214401e68f95 concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=2, total=5.00, sucesso=true
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: duplicate simultaneous requests charged once
+[02:50:12] [Server thread/INFO]: Operação 84566206-ce57-4199-b6ae-bc403be97b2f concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=true, quantidade=10, total=12.50, sucesso=true
+[02:50:12] [zorykai-real-checks/INFO]: CHECK PASS: real sell exact credit and removal
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: right click opens sale confirmation
+[02:50:13] [Server thread/INFO]: Operação f0f349db-d38c-4faa-9996-b7c51ff982db concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=true, quantidade=8, total=10.00, sucesso=true
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: sell all eligible product
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: selling without items rejected
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: native custom components protected from plain-item sale
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: full inventory rejects before withdrawal
+[02:50:13] [Server thread/INFO]: Operação 5ce43cf7-5522-408a-82f2-c33a4e1165f8 concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=false
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: insufficient funds no delivery no debit
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: stale price revision rejected
+[02:50:13] [luckperms-command-executor/INFO]: [LP] Set zorykaimenus.buy to false for crashaudit in context global.
+[02:50:13] [zorykai-real-checks/INFO]: CHECK PASS: LuckPerms denial at transaction execution
+[02:50:13] [luckperms-command-executor/INFO]: [LP] Unset zorykaimenus.buy for crashaudit in context global.
+[02:50:14] [Server thread/ERROR]: Validação de configuração: ./config/zorykaimenus/menus/second.json: ./config/zorykaimenus/menus/second.json: JSON: com.google.gson.stream.MalformedJsonException: Expected ':' at line 1 column 7 path $.bad
+[02:50:14] [Server thread/ERROR]: Validação de configuração: menus/main.json.buttons[help]: actions.id: menu inexistente second
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: invalid reload retains active snapshot
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: valid reload
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: registered Cobblemon item codec
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: invalid registered id rejected
+[02:50:14] [Server thread/INFO]: CrashAudit has made the advancement [The First of Many]
+[02:50:14] [Server thread/INFO]: Operação 4393d267-029b-4501-96ef-b66573a3df3f concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=2, total=650.00, sucesso=true
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: migrated Cobblemon purchase and original price
+[02:50:14] [Server thread/INFO]: CrashAudit has made the advancement [Show Me Your Moves]
+[02:50:14] [Server thread/INFO]: Operação 887ccaab-cd6c-4145-890f-fa32fc7448c4 concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=75000.00, sucesso=true
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: native Cobblemon TM component survives purchase
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: fault injection config loaded
+[02:50:14] [Server thread/ERROR]: Erro interno na transação de addfe7ba-e012-3a64-a090-61b75a849345 na loja example produto stone
+java.lang.IllegalStateException: Moeda não registrada: impactor:checks_missing_currency
+	at knot/com.zorykai.menus.economy.impactor.ImpactorGateway.lambda$currency$1(ImpactorGateway.java:13) ~[zorykaimenus.jar:?]
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at knot/com.zorykai.menus.economy.impactor.ImpactorGateway.currency(ImpactorGateway.java:13) ~[zorykaimenus.jar:?]
+	at knot/com.zorykai.menus.economy.impactor.ImpactorGateway.decimals(ImpactorGateway.java:14) ~[zorykaimenus.jar:?]
+	at knot/com.zorykai.menus.pricing.Pricing.quote(Pricing.java:14) ~[zorykaimenus.jar:?]
+	at knot/com.zorykai.menus.shops.Trades.submit(Trades.java:43) ~[zorykaimenus.jar:?]
+	at knot/com.zorykai.menus.shops.Trades.submit(Trades.java:18) ~[zorykaimenus.jar:?]
+	at knot/com.zorykai.menus.checks.Checks.lambda$trade$10(Checks.java:39) ~[purchase-checks.jar:?]
+	at knot/com.zorykai.menus.checks.Checks.lambda$act$5(Checks.java:32) ~[purchase-checks.jar:?]
+	at knot/com.zorykai.menus.checks.Checks.lambda$server$4(Checks.java:31) ~[purchase-checks.jar:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:162) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18857(class_1255.java:145) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:810) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:815) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: unregistered currency fails before any monetary intent
+[02:50:14] [zorykai-real-checks/INFO]: CHECK PASS: economy restored
+[02:50:14] [Server thread/ERROR]: Compra/venda preservada: horário=2026-12-03T02:50:14.485292745Z, versão=1.4.0, operação=222dc79f-b769-4fa1-a066-0e5f430eae2b, etapa=DEBIT_INTENT, jogador=addfe7ba-e012-3a64-a090-61b75a849345, loja=example, produto=stone, venda=false, quantidade=1, total=2.50, moeda=impactor:dollars, inventárioOnline=true, unidades=0, slots=[]
+java.util.concurrent.CompletionException: java.io.IOException: injected lost response after real account save
+	at knot/com.zorykai.menus.checks.Checks$1.lambda$change$0(Checks.java:94) ~[purchase-checks.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1810) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.io.IOException: injected lost response after real account save
+	... 10 more
+[02:50:15] [zorykai-real-checks/INFO]: CHECK PASS: lost response after real debit preserves pending
+[02:50:15] [Server thread/WARN]: Etapa financeira DEBIT_INTENT sem confirmação na operação 222dc79f-b769-4fa1-a066-0e5f430eae2b de addfe7ba-e012-3a64-a090-61b75a849345
+[02:50:15] [zorykai-real-checks/INFO]: CHECK PASS: unknown finance not retried automatically
+[02:50:15] [Server thread/WARN]: Atestado administrativo: player=addfe7ba-e012-3a64-a090-61b75a849345, operação=222dc79f-b769-4fa1-a066-0e5f430eae2b, aplicado=true
+[02:50:15] [Server thread/INFO]: Operação 222dc79f-b769-4fa1-a066-0e5f430eae2b concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=false
+[02:50:15] [zorykai-real-checks/INFO]: CHECK PASS: confirmed debit attestation safely refunds once
+[02:50:15] [Server thread/INFO]: Operação c78a23fa-9287-47dc-9f92-dcd5984f319c concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=false
+[02:50:15] [zorykai-real-checks/INFO]: CHECK PASS: confirmed debit safely refunded after catalog change
+[02:50:15] [Server thread/INFO]: Operação f63870f3-3874-4f7a-8c5b-dd1f7460febd concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=false
+[02:50:15] [zorykai-real-checks/INFO]: CHECK PASS: capacity rechecked after async debit and refunded
+[02:50:15] [Server thread/INFO]: CrashAudit lost connection: isolated disconnect-during-purchase test
+[02:50:15] [Server thread/INFO]: CrashAudit left the game
+[02:50:15] [Server thread/WARN]: handleDisconnection() called twice
+[02:50:15] [Server thread/INFO]: Operação c9234c4c-7000-4994-8e07-8f5fae43d773 concluída: player=addfe7ba-e012-3a64-a090-61b75a849345, venda=false, quantidade=1, total=2.50, sucesso=false
+[02:50:15] [zorykai-real-checks/INFO]: CHECK PASS: real disconnect during purchase refunded without delivery
+[02:50:15] [Server thread/INFO]: Shutting down schedulers...
+[02:50:15] [Server thread/INFO]: Shutting down scheduler: impactor:sync
+[02:50:15] [Server thread/INFO]: Shutting down scheduler: impactor:async
+[02:50:15] [Server thread/INFO]: Schedulers shutdown successfully!
+[02:50:15] [Server thread/INFO]: Starting shutdown process...
+[02:50:15] [Server thread/INFO]: Closing storage...
+[02:50:15] [Server thread/INFO]: Goodbye!
+[02:50:15] [Server thread/INFO]: Stopping server
+[02:50:15] [Server thread/INFO]: Saving players
+[02:50:15] [Server thread/INFO]: Saving worlds
+[02:50:16] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:50:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:50:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:50:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[02:50:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[02:50:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[02:50:17] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

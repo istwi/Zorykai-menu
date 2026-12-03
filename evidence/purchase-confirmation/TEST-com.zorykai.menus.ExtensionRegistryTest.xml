@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.zorykai.menus.ExtensionRegistryTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-03T02:48:52.446Z" hostname="b317a90efa00" time="0.007">
+  <properties/>
+  <testcase name="closingOldHandleCannotRemoveSameHandlerReregistered()" classname="com.zorykai.menus.ExtensionRegistryTest" time="0.001"/>
+  <testcase name="duplicateIdsAndLifetimeOwnership()" classname="com.zorykai.menus.ExtensionRegistryTest" time="0.002"/>
+  <testcase name="malformedIdentifiersAndNullHandlersRejected()" classname="com.zorykai.menus.ExtensionRegistryTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

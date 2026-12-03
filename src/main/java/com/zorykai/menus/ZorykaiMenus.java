@@ -29,12 +29,12 @@ public final class ZorykaiMenus implements ModInitializer {
   ServerLifecycleEvents.SERVER_STARTED.register(s->{
    server=s;var errors=catalog.reload(s,true);if(!errors.isEmpty())throw new IllegalStateException("Configuração inválida:\n"+String.join("\n",errors));
    try{journal=new Journal(ROOT.resolve("internal/pending.sqlite"));market=new com.zorykai.menus.market.Market(journal);economy=new ImpactorGateway(()->str(catalog.get().economy(),"currency","impactor:dollars"));pricing=new com.zorykai.menus.pricing.Pricing(this);menus=new Menus(this);trades=new Trades(this,journal);pokemonSales=new com.zorykai.menus.pokemon.PokemonSales(this,journal);Commands.aliases(this,s.getCommandManager().getDispatcher());
-    LOG.info("ZorykaiMenus 1.3.5: {} menus, {} lojas",catalog.get().menus().size(),catalog.get().shops().size());
+    LOG.info("ZorykaiMenus 1.4.0: {} menus, {} lojas",catalog.get().menus().size(),catalog.get().shops().size());
    }catch(Exception e){LOG.error("Falha ao iniciar ZorykaiMenus",e);throw new IllegalStateException("Falha ao iniciar ZorykaiMenus",e);}
   });
   ServerPlayConnectionEvents.JOIN.register((handler,sender,s)->{try{if(journal.get(handler.player.getUuid())!=null)recover(handler.player);}catch(Exception e){LOG.error("Recuperação indisponível",e);}});
-  ServerPlayConnectionEvents.DISCONNECT.register((handler,s)->{if(menus!=null)menus.forget(handler.player.getUuid());});
-  ServerLifecycleEvents.SERVER_STOPPED.register(s->{if(economy!=null)economy.close();try{if(journal!=null)journal.close();}catch(Exception e){LOG.error("Falha ao fechar journal",e);}if(errorLogs!=null)errorLogs.close();instance=null;});
+  ServerPlayConnectionEvents.DISCONNECT.register((handler,s)->{if(menus!=null)menus.forget(handler.player.getUuid());com.zorykai.menus.gui.purchase.PurchasePack.forget(handler.player.getUuid());com.zorykai.menus.gui.purchase.PurchaseConfirmation.forget(handler.player.getUuid());});
+  ServerLifecycleEvents.SERVER_STOPPED.register(s->{if(economy!=null)economy.close();try{if(journal!=null)journal.close();}catch(Exception e){LOG.error("Falha ao fechar journal",e);}if(errorLogs!=null)errorLogs.close();com.zorykai.menus.gui.purchase.PurchasePack.clear();com.zorykai.menus.gui.purchase.PurchaseConfirmation.clear();instance=null;});
  }
  public void recover(ServerPlayerEntity p)throws Exception{var tx=journal.get(p.getUuid());if(pokemonSales.owns(tx))pokemonSales.recover(p);else trades.recover(p);}
  public String resolve(UUID player,String txId,boolean applied)throws Exception{var tx=journal.get(player);return pokemonSales.owns(tx)?pokemonSales.resolve(player,txId,applied):trades.resolve(player,txId,applied);}

@@ -1,3 +1,9 @@
+# ZorykaiMenus 1.4.0 — confirmação de compra com pack exclusivo
+
+[Baixar JAR 1.4.0](dist/v1.4.0/zorykaimenus-1.4.0.jar) · [Resource pack](dist/v1.4.0/Zorykai-Purchase-1.4.0.zip) · [Instalação, SHA-1 e fallback](docs/purchase-confirmation/README.md).
+
+Novo painel azul apenas em **Confirmar compra**, com quantidade na mesma tela, máximo por saldo/espaço/componentes e brilho de seleção. Fontes/texturas em namespace próprio, sem sobrescrever baús, inventário ou assets de outros mods. Valores financeiros nos tooltips nativos. Confirmação de venda e serviço financeiro preservados da versão mais recente `1.3.5-shopfix.3`.
+
 # ZorykaiMenus 1.3.5 — acesso por aliases/console e correção de cargo
 
 [Baixar JAR 1.3.5](dist/v1.3.5/zorykaimenus-1.3.5.jar) · [Configurar aliases e comandos de console](docs/menu-access/README.md). Jogadores comuns não abrem arquivos arbitrários por `zmenu open/shop`; console usa `zmenu open <menu> <jogador>` ou `zmenu shop <loja> <jogador>`. Preserva venda de Pokémon pelo PC e corrige prefixos LuckPerms misturando códigos legados e MiniMessage.
