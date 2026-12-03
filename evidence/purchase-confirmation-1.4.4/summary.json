@@ -1,0 +1,21 @@
+{
+  "unitTests": 70,
+  "unitFailures": 0,
+  "purchaseChecks": 59,
+  "financialScenarios": 36,
+  "minecraft": "1.21.1",
+  "java": "21",
+  "fabricLoader": "0.17.2",
+  "cobblemon": "1.8.3",
+  "impactor": "5.3.5",
+  "luckPerms": "5.4.140",
+  "nativeServerExit": 0,
+  "graphicalClientTest": false,
+  "jarSha256": "e64d1888735c0813aef40b15997ede8dab18514604f099db642f59f1fe0f71ce",
+  "geometryChecks": [
+    "native container frame transparent",
+    "no private glyph below126",
+    "footer icons inside borders",
+    "maximum chest-label centered"
+  ]
+}

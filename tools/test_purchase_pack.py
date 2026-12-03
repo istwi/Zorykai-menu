@@ -3,9 +3,11 @@
 from pathlib import Path
 from PIL import Image
 import json,hashlib,zipfile,subprocess
-root=Path(__file__).resolve().parents[1];pack=root/'resource-pack';out=root/'dist/v1.4.3'
+root=Path(__file__).resolve().parents[1];pack=root/'resource-pack';out=root/'dist/v1.4.4'
 assert json.loads((pack/'pack.mcmeta').read_text())['pack']['pack_format']==34
 im=Image.open(pack/'assets/zorykaimenus_purchase/textures/gui/purchase_confirm.png')
+assert im.getchannel('A').crop((0,0,7,256)).getbbox() is None
+assert im.getchannel('A').crop((169,0,256,256)).getbbox() is None
 assert im.size==(256,256) and im.getchannel('A').crop((0,126,256,256)).getbbox() is None
 font=json.loads((pack/'assets/zorykaimenus_purchase/font/ui.json').read_text())['providers'];assert font[0]['advances']['\ue100']==-8
 assert font[1]['chars']==['\ue000'] and font[1]['ascent']==13 and font[1]['height']==256
@@ -18,6 +20,6 @@ assert source[:source.index(' public void confirm(')]==baseline[:baseline.index(
 assert (root/'src/main/java/com/zorykai/menus/gui/LockedMenu.java').read_bytes()==subprocess.check_output(['git','show','74ab8e9:src/main/java/com/zorykai/menus/gui/LockedMenu.java'],cwd=root)
 for name in ['Journal','InventoryPlan','DurableInventory']:
  p=f'src/main/java/com/zorykai/menus/shops/{name}.java';assert (root/p).read_bytes()==subprocess.check_output(['git','show','74ab8e9:'+p],cwd=root)
-zipfile_path=out/'Zorykai-Purchase-1.4.3.zip';assert hashlib.sha1(zipfile_path.read_bytes()).hexdigest()==(out/'RESOURCEPACK-SHA1.txt').read_text().strip()
+zipfile_path=out/'Zorykai-Purchase-1.4.4.zip';assert hashlib.sha1(zipfile_path.read_bytes()).hexdigest()==(out/'RESOURCEPACK-SHA1.txt').read_text().strip()
 with zipfile.ZipFile(zipfile_path) as z:assert z.testzip() is None and 'pack.mcmeta' in z.namelist()
 print('Pack format, private font, alpha bounds, no global textures or models, unchanged sales/menus/journal/inventory core and SHA-1: PASS')

@@ -65,10 +65,8 @@ def text(im,xy,value,color):
  LABELS.append((start,y,x-1,y+max(len(PATTERNS[ch].split('/')) for ch in value),value))
 BLUE='#667ca5';LIGHT='#ffffff';DARK='#c6c6c6';EDGE='#373737'
 im=Image.new('RGBA',(256,256),(0,0,0,0));d=ImageDraw.Draw(im)
-# Familiar vanilla frame and bevels, only in the purchase title glyph.
-d.rectangle((0,0,175,125),fill='#111111');d.rectangle((1,1,174,124),fill='#555555');d.rectangle((2,2,173,123),fill=DARK)
-d.line((3,3,172,3),fill='#ffffff');d.line((3,3,3,122),fill='#ffffff')
-d.line((4,123,173,123),fill='#777777');d.line((173,4,173,123),fill='#777777')
+# Preserve the real container frame and inventory transition; mask only its interior.
+d.rectangle((7,4,168,125),fill=DARK)
 text(im,((176-width('Confirmar compra'))//2,6),'Confirmar compra','#303030')
 d.line((7,14,168,14),fill='#929292');d.line((7,15,168,15),fill='#ffffff')
 def bevel(rect,raised=True):
@@ -95,19 +93,25 @@ d.line((9,68,58,68,58,19),fill='#a5a5a5')
 d.line((10,67,57,67,57,20),fill='#959595')
 for col,row,label in [(3,0,'-10'),(6,0,'-1'),(3,1,'+1'),(6,1,'+10')]:
  x,y=7+18*col,17+18*row
- bevel((x,y,x+52,y+16));text(im,(x+19+(34-width(label))//2,22+18*row),label,'#404040')
-bevel((61,53,167,70));text(im,(82,58),'Máximo','#404040')
+ bevel((x,y,x+52,y+17));text(im,(x+19+(34-width(label))//2,22+18*row),label,'#404040')
+bevel((61,53,167,73));text(im,(116,58),'Máximo','#404040')
 # Breathing room separates the product/quantity region from the final decisions.
 d.line((16,80,159,80),fill='#a0a0a0');d.line((16,81,159,81),fill='#ffffff')
 for first,label in [(0,'Comprar'),(3,'Cancelar'),(6,'Voltar')]:
- x=7+18*first;bevel((x,89,x+52,124))
- text(im,(x+(54-width(label))//2,94),label,'#404040')
-ICON_SLOTS=[10,3,6,12,15,21,46,49,52]
+ x=7+18*first;bevel((x,86,x+52,123))
+ text(im,(x+(54-width(label))//2,113),label,'#404040')
+ICON_SLOTS=[10,3,6,12,15,22,37,40,43]
 for x1,y1,x2,y2,label in LABELS:
  assert 0<=x1<x2<=175 and 0<=y1<y2<=125,(label,x1,y1,x2,y2)
  for slot in ICON_SLOTS:
   ix,iy=8+18*(slot%9),18+18*(slot//9)
   assert x2<=ix or x1>=ix+16 or y2<=iy or y1>=iy+16,('Label overlaps item',label,slot)
+# Item footprints must stay strictly inside the footer and maximum borders.
+for slot,rect in [(22,(61,53,167,73)),(37,(7,86,59,123)),(40,(61,86,113,123)),(43,(115,86,167,123))]:
+ ix,iy=8+18*(slot%9),18+18*(slot//9)
+ assert rect[0]<ix and rect[1]<iy and ix+15<rect[2] and iy+15<rect[3],('Item touches border',slot)
+# Chest + label form a centered group inside the maximum panel.
+assert abs(((80+116+width('Máximo'))/2)-((61+167+1)/2))<=1
 p=PACK/f'assets/{NS}/textures/gui/purchase_confirm.png';p.parent.mkdir(parents=True,exist_ok=True);im.save(p)
 save_json(PACK/'pack.mcmeta',{'pack':{'pack_format':34,'description':'Zorykai • compra simples em estilo vanilla • 1.21.1'}})
 save_json(PACK/f'assets/{NS}/font/ui.json',{'providers':[{'type':'space','advances':{'\ue100':-8}},{'type':'bitmap','file':f'{NS}:gui/purchase_confirm.png','height':256,'ascent':13,'chars':['\ue000']}]})
@@ -115,10 +119,10 @@ save_json(PACK/f'assets/{NS}/font/ui.json',{'providers':[{'type':'space','advanc
 icon=Image.new('RGBA',(64,64),DARK);ImageDraw.Draw(icon).rounded_rectangle((2,2,61,61),radius=6,outline=BLUE,width=2);text(icon,(29,28),'Z',LIGHT);icon.save(PACK/'pack.png')
 preview=im.crop((0,0,176,126)).resize((1056,756),Image.Resampling.NEAREST)
 preview.save(ROOT/'docs/purchase-preview.png')
-out=ROOT/'dist/v1.4.3';out.mkdir(parents=True,exist_ok=True)
-with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.3.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+out=ROOT/'dist/v1.4.4';out.mkdir(parents=True,exist_ok=True)
+with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.4.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
  for f in sorted(PACK.rglob('*')):
   if f.is_file():
    info=zipfile.ZipInfo(f.relative_to(PACK).as_posix(),(2026,12,3,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o644<<16;z.writestr(info,f.read_bytes())
-data=(out/'Zorykai-Purchase-1.4.3.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
+data=(out/'Zorykai-Purchase-1.4.4.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
 print('Pack SHA-1:',hashlib.sha1(data).hexdigest())

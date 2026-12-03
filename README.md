@@ -1,3 +1,7 @@
+# ZorykaiMenus 1.4.4 — bordas e alinhamento corrigidos
+
+[Baixar JAR](dist/v1.4.4/zorykaimenus-1.4.4.jar) · [Pack com Breed](dist/v1.4.4/combined/Zorykai-Breed-Purchase-1.4.4.zip) · [Instalação](docs/purchase-confirmation/ALIGNMENT-1.4.4.md). Moldura nativa preservada, ícones do rodapé afastados da borda e conjunto Máximo centralizado.
+
 # ZorykaiMenus 1.4.3 — até 64 unidades e compras sem fechar
 
 [Baixar JAR](dist/v1.4.3/zorykaimenus-1.4.3.jar) · [Pack com Breed](dist/v1.4.3/combined/Zorykai-Breed-Purchase-1.4.3.zip) · [Instalação e regras](docs/purchase-confirmation/REPEAT-1.4.3.md). Comprar à esquerda, Cancelar no centro e Voltar à direita; moldura do produto com profundidade.
