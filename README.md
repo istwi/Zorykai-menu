@@ -1,3 +1,7 @@
+# Pack de compra 1.4.2 — acabamento refinado
+
+[Instalação e novo SHA-1](docs/purchase-confirmation/POLISH-1.4.2.md). Usa o mesmo JAR 1.4.1; somente a textura foi alterada.
+
 # ZorykaiMenus 1.4.1 — confirmação de compra com acabamento vanilla
 
 [Baixar JAR 1.4.1](dist/v1.4.1/zorykaimenus-1.4.1.jar) · [Pack combinado com Breed](dist/v1.4.1/combined/Zorykai-Breed-Purchase-1.4.1.zip) · [Instalação e detalhes](docs/purchase-confirmation/REDESIGN-1.4.1.md).

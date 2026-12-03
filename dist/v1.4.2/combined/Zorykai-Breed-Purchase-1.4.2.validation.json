@@ -1,0 +1,16 @@
+{
+  "originalSha1": "44487b383398cd6f827750295bd5b026f436d1b9",
+  "purchaseSha1": "45c3bdc0b4b28f5e1d60b1d1b99850de90e6a594",
+  "combinedSha1": "1ca5d6b8e68307e5b738a51635427c7c6bc1926f",
+  "combinedSha256": "80f1b99f4756de55ed0d8b90a41378fd1ae7423fe4c4ca8ca97523f115397f53",
+  "originalFiles": 2033,
+  "combinedFiles": 2035,
+  "addedFiles": [
+    "assets/zorykaimenus_purchase/font/ui.json",
+    "assets/zorykaimenus_purchase/textures/gui/purchase_confirm.png"
+  ],
+  "allOriginalFilesByteIdentical": true,
+  "originalPackMetadataPreserved": true,
+  "originalCreditsAndLicensesPreserved": true,
+  "breedPackId": "cd77918b-6448-4bb4-8c7f-de4fda6a318a"
+}
