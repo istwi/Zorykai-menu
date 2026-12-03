@@ -75,11 +75,7 @@ public final class PurchaseConfirmation {
  private void group(int start,int length,int iconSlot,ItemStack icon,IntConsumer action){
   for(int i=0;i<length;i++)screen.button(start+i,start+i==iconSlot?icon:ItemStack.EMPTY,action);
  }
- private ItemStack shifted(ItemStack icon){
-  if(PurchasePack.active(player))icon.set(DataComponentTypes.CUSTOM_MODEL_DATA,new CustomModelDataComponent(8910406));return icon;
- }
  private void action(int first,ItemStack icon,IntConsumer callback){
-  shifted(icon);
   for(int row=4;row<=5;row++)for(int col=first;col<first+3;col++)screen.button(row*9+col,ItemStack.EMPTY,callback);
   screen.button(36+first+1,icon,callback);
  }
@@ -92,7 +88,7 @@ public final class PurchaseConfirmation {
   // Real delivery still uses InventoryPlan and legal native stack sizes, never this display copy.
   display.set(DataComponentTypes.CUSTOM_NAME,Texts.text(str(product,"name",item.getName().getString()),player,balance));display.set(DataComponentTypes.LORE,new LoreComponent(lore.stream().map(v->Texts.text(v,player,balance)).toList()));screen.button(PRODUCT,display,null);
 
-  group(21,6,MAXIMUM,shifted(button(Items.CHEST,"<blue><bold>Comprar máximo",List.of("<gray>Considera saldo, desconto VIP, limite,","<gray>espaço, pilhas e componentes do produto.","<gray>Seleciona sem comprar. Confirme depois."),maximumSelected)),b->requestBalance(true));
+  group(21,6,MAXIMUM,button(Items.CHEST,"<blue><bold>Comprar máximo",List.of("<gray>Considera saldo, desconto VIP, limite,","<gray>espaço, pilhas e componentes do produto.","<gray>Seleciona sem comprar. Confirme depois."),maximumSelected),b->requestBalance(true));
   int[] deltas={-10,-1,1,10};
   for(int i=0;i<4;i++){int delta=deltas[i];var ball=registered(delta<0?"cobblemon:poke_ball":"cobblemon:friend_ball",delta<0?Items.RED_DYE:Items.LIME_DYE);group(DELTAS[i],3,DELTAS[i],button(ball,"<white><bold>"+(delta>0?"+":"")+delta,List.of("<gray>Altera a quantidade sem fechar a tela.","<gray>Mínimo 1; máximo "+Math.min(64,app.pricing.limit(product))),false),b->choose((long)quantity+delta));}
   action(6,button(registered("cobblemon:eject_button",Items.ARROW),"<blue>Voltar",List.of("<gray>Volta à mesma página da loja.","<gray>Nenhuma cobrança."),false),b->{if(valid())app.menus.open(player,true,parent.id(),parent.page(),false);});

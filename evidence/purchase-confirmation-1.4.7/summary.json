@@ -1,0 +1,18 @@
+{
+  "unitTests": 70,
+  "unitFailures": 0,
+  "purchaseChecks": 65,
+  "financialScenarios": 36,
+  "nativeServerExit": 0,
+  "minecraft": "1.21.1",
+  "fabricLoader": "0.17.2",
+  "java": "21",
+  "cobblemon": "1.8.3",
+  "impactor": "5.3.5",
+  "luckPerms": "5.4.140",
+  "graphicalClientTest": false,
+  "jarSha256": "3d53510eb3153ab2e2efe3713ac1985ac5fffd456ba6c95ca4afe91fc80f1428",
+  "customItemModels": false,
+  "customModelDataOnButtons": false,
+  "nativeHoverRetained": true
+}

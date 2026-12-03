@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "zorykaimenus",
-  "version": "1.4.6",
+  "version": "1.4.7",
   "name": "ZorykaiMenus",
   "description": "Menus e lojas server-side com economia Impactor",
   "environment": "server",

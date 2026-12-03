@@ -1,3 +1,7 @@
+# ZorykaiMenus1.4.7 — ícones alinhados ao realce nativo
+
+[Baixar JAR](dist/v1.4.7/zorykaimenus-1.4.7.jar) · [Pack com Breed](dist/v1.4.7/combined/Zorykai-Breed-Purchase-1.4.7.zip) · [Instalação e limites do realce](docs/purchase-confirmation/HOVER-1.4.7.md). Remove os modelos deslocados, aproxima Máximo do baú e ajusta os textos aos ícones nativos.
+
 # ZorykaiMenus1.4.6 — ícones deslocados e quantidades por coluna
 
 [Baixar JAR](dist/v1.4.6/zorykaimenus-1.4.6.jar) · [Pack com Breed](dist/v1.4.6/combined/Zorykai-Breed-Purchase-1.4.6.zip) · [Instalação](docs/purchase-confirmation/ICONS-1.4.6.md). Ícones do rodapé3 pixels abaixo, Máximo compacto e controles negativos à esquerda/positivos à direita.
