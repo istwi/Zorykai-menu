@@ -93,30 +93,34 @@ d.line((9,71,9,19,58,19),fill='#717171')
 d.line((10,70,10,20,57,20),fill='#7c7c7c')
 d.line((9,71,58,71,58,19),fill='#a5a5a5')
 d.line((10,70,57,70,57,20),fill='#959595')
-for col,row,label in [(3,0,'-10'),(6,0,'-1'),(3,1,'+1'),(6,1,'+10')]:
+for col,row,label in [(3,0,'-1'),(6,0,'+1'),(3,1,'-10'),(6,1,'+10')]:
  x,y=7+18*col,17+18*row
  bevel((x,y,x+52,y+17));text(im,(x+19+(34-width(label))//2,22+18*row),label,'#404040')
-bevel(MAXIMUM_FRAME);text(im,(116,59),'Máximo','#404040')
+bevel(MAXIMUM_FRAME);text(im,(109,59),'Máximo','#404040')
 # Breathing room separates the product/quantity region from the final decisions.
 d.line((16,80,159,80),fill='#a0a0a0');d.line((16,81,159,81),fill='#ffffff')
 for first,label in [(0,'Comprar'),(3,'Cancelar'),(6,'Voltar')]:
  x=7+18*first;bevel((x,86,x+52,123))
- text(im,(x+(54-width(label))//2,110),label,'#404040')
+ text(im,(x+(54-width(label))//2,113),label,'#404040')
 ICON_SLOTS=[10,3,6,12,15,22,37,40,43]
 for x1,y1,x2,y2,label in LABELS:
  assert 0<=x1<x2<=175 and 0<=y1<y2<=125,(label,x1,y1,x2,y2)
  for slot in ICON_SLOTS:
   ix,iy=8+18*(slot%9),18+18*(slot//9)
+  if slot==22:ix+=7
+  if slot in [37,40,43]:iy+=3
   assert x2<=ix or x1>=ix+16 or y2<=iy or y1>=iy+16,('Label overlaps item',label,slot)
 # Item footprints must stay strictly inside the footer and maximum borders.
 for slot,rect in [(22,(61,53,167,73)),(37,(7,86,59,123)),(40,(61,86,113,123)),(43,(115,86,167,123))]:
  ix,iy=8+18*(slot%9),18+18*(slot//9)
+ if slot==22:ix+=7
+ if slot in [37,40,43]:iy+=3
  assert rect[0]<ix and rect[1]<iy and ix+15<rect[2] and iy+15<rect[3],('Item touches border',slot)
 # Equal bottom edge and centered horizontal groups in the upper section.
 assert PRODUCT_FRAME[3]==MAXIMUM_FRAME[3]
 assert abs((PRODUCT_FRAME[0]+PRODUCT_FRAME[2])/2-(26+7.5))<=0.5
 # Chest + label form a centered group inside the maximum panel.
-assert abs(((80+116+width('Máximo'))/2)-((61+167+1)/2))<=1
+assert abs(((87+109+width('Máximo'))/2)-((61+167+1)/2))<=1
 p=PACK/f'assets/{NS}/textures/gui/purchase_confirm.png';p.parent.mkdir(parents=True,exist_ok=True);im.save(p)
 save_json(PACK/'pack.mcmeta',{'pack':{'pack_format':34,'description':'Zorykai • compra simples em estilo vanilla • 1.21.1'}})
 save_json(PACK/f'assets/{NS}/font/ui.json',{'providers':[{'type':'space','advances':{'\ue100':-8}},{'type':'bitmap','file':f'{NS}:gui/purchase_confirm.png','height':256,'ascent':13,'chars':['\ue000']}]})
@@ -124,10 +128,22 @@ save_json(PACK/f'assets/{NS}/font/ui.json',{'providers':[{'type':'space','advanc
 icon=Image.new('RGBA',(64,64),DARK);ImageDraw.Draw(icon).rounded_rectangle((2,2,61,61),radius=6,outline=BLUE,width=2);text(icon,(29,28),'Z',LIGHT);icon.save(PACK/'pack.png')
 preview=im.crop((0,0,176,126)).resize((1056,756),Image.Resampling.NEAREST)
 preview.save(ROOT/'docs/purchase-preview.png')
-out=ROOT/'dist/v1.4.5';out.mkdir(parents=True,exist_ok=True)
-with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.5.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+out=ROOT/'dist/v1.4.6';out.mkdir(parents=True,exist_ok=True)
+# Reserved model marker applies only to detached menu button stacks.
+import copy
+for key,entry in json.loads((ROOT/'tools/purchase_model_bases.json').read_text()).items():
+ ns,name=key.split(':');base=entry['base'];model=f'{NS}:item/{name}'
+ save_json(PACK/f'assets/{NS}/models/item/{name}_base.json',base)
+ shifted=copy.deepcopy(base)
+ gui=copy.deepcopy(entry['gui']);gui['translation']=entry['offset']
+ shifted.setdefault('display',{})['gui']=gui
+ save_json(PACK/f'assets/{NS}/models/item/{name}_shifted.json',shifted)
+ carrier=copy.deepcopy(base)
+ carrier['overrides']=[{'predicate':{'custom_model_data':8910406},'model':model+'_shifted'}, {'predicate':{'custom_model_data':8910407},'model':model+'_base'}]
+ save_json(PACK/f'assets/{ns}/models/item/{name}.json',carrier)
+with zipfile.ZipFile(out/'Zorykai-Purchase-1.4.6.zip','w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
  for f in sorted(PACK.rglob('*')):
   if f.is_file():
    info=zipfile.ZipInfo(f.relative_to(PACK).as_posix(),(2026,12,3,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o644<<16;z.writestr(info,f.read_bytes())
-data=(out/'Zorykai-Purchase-1.4.5.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
+data=(out/'Zorykai-Purchase-1.4.6.zip').read_bytes();(out/'RESOURCEPACK-SHA1.txt').write_text(hashlib.sha1(data).hexdigest()+'\n')
 print('Pack SHA-1:',hashlib.sha1(data).hexdigest())

@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/arrow"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        -3,
+        0
+      ]
+    }
+  }
+}

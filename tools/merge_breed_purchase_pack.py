@@ -21,7 +21,7 @@ old=entries(a.breed);new=entries(a.purchase)
 assert hashlib.sha1(a.breed.read_bytes()).hexdigest()=='44487b383398cd6f827750295bd5b026f436d1b9','Original Breed ZIP does not match supplied SHA-1'
 assert json.loads(old['pack.mcmeta'])['pack']['pack_format']==34
 assert json.loads(new['pack.mcmeta'])['pack']['pack_format']==34
-added={n:d for n,d in new.items() if n.startswith('assets/zorykaimenus_purchase/')}
+added={n:d for n,d in new.items() if n.startswith('assets/')}
 assert added and all(n not in old or old[n]==d for n,d in added.items()),'Conflicting asset'
 combined=old|added;a.output.parent.mkdir(parents=True,exist_ok=True)
 with zipfile.ZipFile(a.output,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:

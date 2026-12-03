@@ -1,0 +1,31 @@
+{
+  "originalSha1": "44487b383398cd6f827750295bd5b026f436d1b9",
+  "purchaseSha1": "f8879c98be0f09c6112998650671c5550ec8d1f1",
+  "combinedSha1": "0dbba7c36036aa4602bc4018cf5defbeca923c94",
+  "combinedSha256": "36cbb1c6ec42c6ba1dfbce1796224aa08d4f2d763449faffccdd9405febdb928",
+  "originalFiles": 2033,
+  "combinedFiles": 2050,
+  "addedFiles": [
+    "assets/cobblemon/models/item/eject_button.json",
+    "assets/minecraft/models/item/arrow.json",
+    "assets/minecraft/models/item/chest.json",
+    "assets/minecraft/models/item/lime_concrete.json",
+    "assets/minecraft/models/item/red_concrete.json",
+    "assets/zorykaimenus_purchase/font/ui.json",
+    "assets/zorykaimenus_purchase/models/item/arrow_base.json",
+    "assets/zorykaimenus_purchase/models/item/arrow_shifted.json",
+    "assets/zorykaimenus_purchase/models/item/chest_base.json",
+    "assets/zorykaimenus_purchase/models/item/chest_shifted.json",
+    "assets/zorykaimenus_purchase/models/item/eject_button_base.json",
+    "assets/zorykaimenus_purchase/models/item/eject_button_shifted.json",
+    "assets/zorykaimenus_purchase/models/item/lime_concrete_base.json",
+    "assets/zorykaimenus_purchase/models/item/lime_concrete_shifted.json",
+    "assets/zorykaimenus_purchase/models/item/red_concrete_base.json",
+    "assets/zorykaimenus_purchase/models/item/red_concrete_shifted.json",
+    "assets/zorykaimenus_purchase/textures/gui/purchase_confirm.png"
+  ],
+  "allOriginalFilesByteIdentical": true,
+  "originalPackMetadataPreserved": true,
+  "originalCreditsAndLicensesPreserved": true,
+  "breedPackId": "cd77918b-6448-4bb4-8c7f-de4fda6a318a"
+}

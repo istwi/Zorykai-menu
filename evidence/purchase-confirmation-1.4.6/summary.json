@@ -1,0 +1,27 @@
+{
+  "unitTests": 70,
+  "unitFailures": 0,
+  "purchaseChecks": 65,
+  "financialScenarios": 36,
+  "nativeServerExit": 0,
+  "minecraft": "1.21.1",
+  "fabricLoader": "0.17.2",
+  "java": "21",
+  "cobblemon": "1.8.3",
+  "impactor": "5.3.5",
+  "luckPerms": "5.4.140",
+  "graphicalClientTest": false,
+  "jarSha256": "29dcfd17eedfdb69494434fa069e909c87fa3b12e506a60ba514b08b95622125",
+  "modelMarker": 8910406,
+  "footerModelOffset": [
+    0,
+    -3,
+    0
+  ],
+  "maximumModelOffset": [
+    7,
+    0,
+    0
+  ],
+  "normalModelFallbackThreshold": 8910407
+}

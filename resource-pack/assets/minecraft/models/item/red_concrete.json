@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:block/red_concrete",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 8910406
+      },
+      "model": "zorykaimenus_purchase:item/red_concrete_shifted"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8910407
+      },
+      "model": "zorykaimenus_purchase:item/red_concrete_base"
+    }
+  ]
+}

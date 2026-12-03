@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobblemon:item/held_items/eject_button"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        -3,
+        0
+      ]
+    }
+  }
+}

@@ -1,3 +1,7 @@
+# ZorykaiMenus1.4.6 — ícones deslocados e quantidades por coluna
+
+[Baixar JAR](dist/v1.4.6/zorykaimenus-1.4.6.jar) · [Pack com Breed](dist/v1.4.6/combined/Zorykai-Breed-Purchase-1.4.6.zip) · [Instalação](docs/purchase-confirmation/ICONS-1.4.6.md). Ícones do rodapé3 pixels abaixo, Máximo compacto e controles negativos à esquerda/positivos à direita.
+
 # Pack1.4.5 — quadro do produto alinhado ao Máximo
 
 [Download e instalação](docs/purchase-confirmation/TOP-ALIGNMENT-1.4.5.md). Usa o mesmo JAR1.4.4; somente a textura mudou.
