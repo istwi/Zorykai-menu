@@ -74,7 +74,12 @@ public final class Menus {
   menu.sendContentUpdates();
  }
  public LockedMenu display(ServerPlayerEntity p,int rows,String title,BigDecimal balance){
-  LockedMenu[] holder=new LockedMenu[1];p.openHandledScreen(new SimpleNamedScreenHandlerFactory((sync,inv,player)->holder[0]=new LockedMenu(sync,inv,p,rows),Texts.text(title,p,balance)));return holder[0];
+  return display(p,rows,Texts.text(title,p,balance));
+ }
+ public static LockedMenu display(ServerPlayerEntity p,int rows,net.minecraft.text.Text title){
+  // Clean up the old menu without returning the client to gameplay between screens.
+  if(p.currentScreenHandler instanceof LockedMenu)p.onHandledScreenClosed();
+  LockedMenu[] holder=new LockedMenu[1];p.openHandledScreen(new SimpleNamedScreenHandlerFactory((sync,inv,player)->holder[0]=new LockedMenu(sync,inv,p,rows),title));return holder[0];
  }
  public ItemStack icon(ServerPlayerEntity p,JsonObject spec,String name,List<String> lore,BigDecimal balance){
   var rendered=ItemsJson.readIcon(p.getServer(),spec);ItemStack item=rendered.stack();

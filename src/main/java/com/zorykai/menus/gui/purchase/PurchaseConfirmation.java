@@ -7,7 +7,6 @@ import com.zorykai.menus.shops.InventoryPlan;
 import com.zorykai.menus.util.ItemsJson;
 import com.zorykai.menus.placeholders.Texts;
 import net.minecraft.server.network.ServerPlayerEntity;
-import net.minecraft.screen.SimpleNamedScreenHandlerFactory;
 import net.minecraft.item.*;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.*;
@@ -27,7 +26,7 @@ public final class PurchaseConfirmation {
  private PurchaseConfirmation(ZorykaiMenus app,ServerPlayerEntity player,Menus.Location parent,JsonObject product,int quantity,long revision){this.app=app;this.player=player;this.parent=parent;this.product=product.deepCopy();this.revision=revision;select(quantity);}
  public static void open(ZorykaiMenus app,ServerPlayerEntity player,Menus.Location parent,JsonObject product,int quantity,long revision){
   var state=new PurchaseConfirmation(app,player,parent,product,quantity,revision);
-  player.openHandledScreen(new SimpleNamedScreenHandlerFactory((sync,inv,p)->state.screen=new LockedMenu(sync,inv,player,6),PurchasePack.title(player)));
+  state.screen=Menus.display(player,6,PurchasePack.title(player));
   ACTIVE.put(player.getUuid(),state);state.screen.closeAction=()->ACTIVE.remove(player.getUuid(),state);
   state.screen.refreshAction=state::refresh;state.render();state.requestBalance(false);
  }
